@@ -1,0 +1,473 @@
+[
+  {
+    "id": 1,
+    "categoria": "Geografia",
+    "titulo": "Países que começam com B",
+    "respostas": ["Brasil", "Bolívia", "Bélgica", "Belarus", "Belize", "Bahamas", "Bahrein", "Bangladesh", "Barbados", "Benin", "Butão", "Botsuana", "Brunei", "Bulgária"]
+  },
+  {
+    "id": 2,
+    "categoria": "Geografia",
+    "titulo": "Capitais da América do Sul",
+    "respostas": ["Brasília", "Buenos Aires", "Montevidéu", "Assunção", "Santiago", "Lima", "Quito", "Bogotá", "Caracas", "Georgetown", "Paramaribo", "Sucre"]
+  },
+  {
+    "id": 3,
+    "categoria": "Geografia",
+    "titulo": "Estados brasileiros com litoral",
+    "respostas": ["Amapá", "Pará", "Maranhão", "Piauí", "Ceará", "Rio Grande do Norte", "Paraíba", "Pernambuco", "Alagoas", "Sergipe", "Bahia", "Espírito Santo", "Rio de Janeiro", "São Paulo", "Paraná", "Santa Catarina", "Rio Grande do Sul"]
+  },
+  {
+    "id": 4,
+    "categoria": "Geografia",
+    "titulo": "Países da Europa",
+    "respostas": ["Portugal", "Espanha", "França", "Itália", "Alemanha", "Bélgica", "Holanda", "Suíça", "Áustria", "Polônia", "Grécia", "Noruega", "Suécia", "Finlândia", "Irlanda"]
+  },
+  {
+    "id": 5,
+    "categoria": "Animais",
+    "titulo": "Animais que vivem no mar",
+    "respostas": ["Tubarão", "Baleia", "Golfinho", "Polvo", "Lula", "Foca", "Morsa", "Arraia", "Cavalo-marinho", "Água-viva", "Estrela-do-mar", "Caranguejo"]
+  },
+  {
+    "id": 6,
+    "categoria": "Animais",
+    "titulo": "Animais que começam com C",
+    "respostas": ["Cachorro", "Cavalo", "Camelo", "Canguru", "Capivara", "Castor", "Cobra", "Coelho", "Coruja", "Crocodilo", "Chimpanzé", "Caranguejo"]
+  },
+  {
+    "id": 7,
+    "categoria": "Animais",
+    "titulo": "Aves que você conhece",
+    "respostas": ["Águia", "Arara", "Avestruz", "Beija-flor", "Bem-te-vi", "Canário", "Coruja", "Flamingo", "Galinha", "Papagaio", "Pato", "Pinguim", "Sabiá", "Tucano"]
+  },
+  {
+    "id": 8,
+    "categoria": "Filmes",
+    "titulo": "Filmes da Disney ou Pixar",
+    "respostas": ["Toy Story", "Carros", "Up", "Procurando Nemo", "Os Incríveis", "Ratatouille", "Moana", "Frozen", "Encanto", "Aladdin", "Mulan", "O Rei Leão", "Divertida Mente", "Coco"]
+  },
+  {
+    "id": 9,
+    "categoria": "Filmes",
+    "titulo": "Filmes com super-heróis",
+    "respostas": ["Homem-Aranha", "Batman", "Superman", "Mulher-Maravilha", "Aquaman", "Vingadores", "Pantera Negra", "Homem de Ferro", "Thor", "Capitão América", "Deadpool", "Doutor Estranho"]
+  },
+  {
+    "id": 10,
+    "categoria": "Filmes",
+    "titulo": "Filmes que ganharam continuação",
+    "respostas": ["Avatar", "Toy Story", "Frozen", "Shrek", "Matrix", "Rocky", "Creed", "Jurassic Park", "De Volta para o Futuro", "John Wick", "Missão Impossível", "Harry Potter"]
+  },
+  {
+    "id": 11,
+    "categoria": "Comidas",
+    "titulo": "Sabores de pizza",
+    "respostas": ["Calabresa", "Mussarela", "Margherita", "Portuguesa", "Quatro queijos", "Frango com catupiry", "Pepperoni", "Napolitana", "Atum", "Palmito", "Brócolis", "Chocolate"]
+  },
+  {
+    "id": 12,
+    "categoria": "Comidas",
+    "titulo": "Frutas tropicais",
+    "respostas": ["Abacaxi", "Manga", "Maracujá", "Coco", "Banana", "Mamão", "Goiaba", "Acerola", "Caju", "Carambola", "Graviola", "Pitanga"]
+  },
+  {
+    "id": 13,
+    "categoria": "Comidas",
+    "titulo": "Pratos típicos brasileiros",
+    "respostas": ["Feijoada", "Acarajé", "Moqueca", "Baião de dois", "Pão de queijo", "Vatapá", "Tacacá", "Barreado", "Virado à paulista", "Arroz carreteiro", "Bobó de camarão"]
+  },
+  {
+    "id": 14,
+    "categoria": "Comidas",
+    "titulo": "Doces de festa",
+    "respostas": ["Brigadeiro", "Beijinho", "Cajuzinho", "Olho de sogra", "Quindim", "Bicho de pé", "Camafeu", "Doce de leite", "Paçoca", "Pé de moleque", "Cupcake"]
+  },
+  {
+    "id": 15,
+    "categoria": "Esportes",
+    "titulo": "Esportes com bola",
+    "respostas": ["Futebol", "Basquete", "Vôlei", "Tênis", "Handebol", "Rugby", "Beisebol", "Golfe", "Polo aquático", "Futsal", "Queimada", "Críquete"]
+  },
+  {
+    "id": 16,
+    "categoria": "Esportes",
+    "titulo": "Times brasileiros de futebol",
+    "respostas": ["Flamengo", "Corinthians", "Palmeiras", "Santos", "São Paulo", "Vasco", "Fluminense", "Botafogo", "Grêmio", "Internacional", "Cruzeiro", "Atlético Mineiro", "Bahia", "Fortaleza"]
+  },
+  {
+    "id": 17,
+    "categoria": "Esportes",
+    "titulo": "Modalidades olímpicas",
+    "respostas": ["Atletismo", "Natação", "Ginástica", "Judô", "Boxe", "Esgrima", "Ciclismo", "Remo", "Vela", "Triatlo", "Skate", "Surfe", "Taekwondo"]
+  },
+  {
+    "id": 18,
+    "categoria": "Música",
+    "titulo": "Instrumentos musicais",
+    "respostas": ["Violão", "Guitarra", "Piano", "Teclado", "Bateria", "Baixo", "Violino", "Flauta", "Saxofone", "Trompete", "Acordeão", "Pandeiro", "Cavaquinho"]
+  },
+  {
+    "id": 19,
+    "categoria": "Música",
+    "titulo": "Cantores brasileiros",
+    "respostas": ["Caetano Veloso", "Gilberto Gil", "Gal Costa", "Rita Lee", "Roberto Carlos", "Marisa Monte", "Djavan", "Ivete Sangalo", "Anitta", "Ludmilla", "Seu Jorge", "Elis Regina"]
+  },
+  {
+    "id": 20,
+    "categoria": "Música",
+    "titulo": "Gêneros musicais",
+    "respostas": ["Rock", "Pop", "Samba", "Pagode", "Sertanejo", "Funk", "Jazz", "Blues", "Forró", "Reggae", "Rap", "MPB", "Eletrônica", "Clássica"]
+  },
+  {
+    "id": 21,
+    "categoria": "Música",
+    "titulo": "Bandas internacionais",
+    "respostas": ["Beatles", "Queen", "Coldplay", "U2", "Metallica", "Nirvana", "Oasis", "ABBA", "Maroon 5", "Imagine Dragons", "Foo Fighters", "Radiohead"]
+  },
+  {
+    "id": 22,
+    "categoria": "Tecnologia",
+    "titulo": "Aplicativos que quase todo mundo tem no celular"
+  },
+  {
+    "id": 23,
+    "categoria": "Tecnologia",
+    "titulo": "Coisas que você pode fazer com um smartphone"
+  },
+  {
+    "id": 24,
+    "categoria": "Tecnologia",
+    "titulo": "Marcas de eletrônicos"
+  },
+  {
+    "id": 25,
+    "categoria": "Tecnologia",
+    "titulo": "Termos relacionados à internet"
+  },
+  {
+    "id": 26,
+    "categoria": "Tecnologia",
+    "titulo": "Coisas que usam inteligência artificial"
+  },
+  {
+    "id": 27,
+    "categoria": "Cotidiano",
+    "titulo": "Coisas que você faz antes de dormir"
+  },
+  {
+    "id": 28,
+    "categoria": "Cotidiano",
+    "titulo": "Objetos encontrados em uma cozinha"
+  },
+  {
+    "id": 29,
+    "categoria": "Cotidiano",
+    "titulo": "Desculpas para chegar atrasado"
+  },
+  {
+    "id": 30,
+    "categoria": "Cotidiano",
+    "titulo": "Coisas que sempre somem dentro de casa"
+  },
+  {
+    "id": 31,
+    "categoria": "Cotidiano",
+    "titulo": "Motivos para cancelar um compromisso"
+  },
+  {
+    "id": 32,
+    "categoria": "História",
+    "titulo": "Personagens históricos famosos"
+  },
+  {
+    "id": 33,
+    "categoria": "História",
+    "titulo": "Civilizações da Antiguidade"
+  },
+  {
+    "id": 34,
+    "categoria": "História",
+    "titulo": "Invenções que mudaram o mundo"
+  },
+  {
+    "id": 35,
+    "categoria": "História",
+    "titulo": "Acontecimentos históricos do Brasil"
+  },
+  {
+    "id": 36,
+    "categoria": "Séries",
+    "titulo": "Séries que todo mundo já comentou"
+  },
+  {
+    "id": 37,
+    "categoria": "Séries",
+    "titulo": "Personagens de séries de comédia"
+  },
+  {
+    "id": 38,
+    "categoria": "Séries",
+    "titulo": "Séries disponíveis em serviços de streaming"
+  },
+  {
+    "id": 39,
+    "categoria": "Séries",
+    "titulo": "Séries com mais de cinco temporadas"
+  },
+  {
+    "id": 40,
+    "categoria": "Natureza",
+    "titulo": "Fenômenos naturais"
+  },
+  {
+    "id": 41,
+    "categoria": "Natureza",
+    "titulo": "Coisas encontradas em uma floresta"
+  },
+  {
+    "id": 42,
+    "categoria": "Natureza",
+    "titulo": "Tipos de flores"
+  },
+  {
+    "id": 43,
+    "categoria": "Natureza",
+    "titulo": "Coisas que podem ser recicladas"
+  },
+  {
+    "id": 44,
+    "categoria": "Viagens",
+    "titulo": "Coisas que não podem faltar na mala"
+  },
+  {
+    "id": 45,
+    "categoria": "Viagens",
+    "titulo": "Destinos turísticos brasileiros"
+  },
+  {
+    "id": 46,
+    "categoria": "Viagens",
+    "titulo": "Coisas que podem dar errado em uma viagem"
+  },
+  {
+    "id": 47,
+    "categoria": "Viagens",
+    "titulo": "Cidades famosas ao redor do mundo"
+  },
+  {
+    "id": 48,
+    "categoria": "Infância",
+    "titulo": "Brincadeiras de criança"
+  },
+  {
+    "id": 49,
+    "categoria": "Infância",
+    "titulo": "Desenhos animados que marcaram época"
+  },
+  {
+    "id": 50,
+    "categoria": "Infância",
+    "titulo": "Coisas encontradas em uma escola"
+  },
+  {
+    "id": 51,
+    "categoria": "Infância",
+    "titulo": "Brinquedos que não precisam de eletricidade"
+  },
+  {
+    "id": 52,
+    "categoria": "Profissões",
+    "titulo": "Profissões que usam uniforme"
+  },
+  {
+    "id": 53,
+    "categoria": "Profissões",
+    "titulo": "Profissões que trabalham durante a noite"
+  },
+  {
+    "id": 54,
+    "categoria": "Profissões",
+    "titulo": "Profissões relacionadas à arte"
+  },
+  {
+    "id": 55,
+    "categoria": "Profissões",
+    "titulo": "Profissões que trabalham ao ar livre"
+  },
+  {
+    "id": 56,
+    "categoria": "Cultura Pop",
+    "titulo": "Super-heróis que não fazem parte dos Vingadores"
+  },
+  {
+    "id": 57,
+    "categoria": "Cultura Pop",
+    "titulo": "Personagens que usam máscara"
+  },
+  {
+    "id": 58,
+    "categoria": "Cultura Pop",
+    "titulo": "Vilões famosos da ficção"
+  },
+  {
+    "id": 59,
+    "categoria": "Cultura Pop",
+    "titulo": "Personagens que possuem poderes mágicos"
+  },
+  {
+    "id": 60,
+    "categoria": "Festa",
+    "titulo": "Coisas que não podem faltar em uma festa"
+  },
+  {
+    "id": 61,
+    "categoria": "Festa",
+    "titulo": "Músicas que fazem todo mundo cantar junto"
+  },
+  {
+    "id": 62,
+    "categoria": "Festa",
+    "titulo": "Motivos para fazer um brinde"
+  },
+  {
+    "id": 63,
+    "categoria": "Festa",
+    "titulo": "Coisas que alguém faz quando dança mal"
+  },
+  {
+    "id": 64,
+    "categoria": "Humor",
+    "titulo": "Coisas que você não deveria dizer em um primeiro encontro"
+  },
+  {
+    "id": 65,
+    "categoria": "Humor",
+    "titulo": "Situações em que é difícil segurar o riso"
+  },
+  {
+    "id": 66,
+    "categoria": "Humor",
+    "titulo": "Coisas estranhas para se levar a uma reunião"
+  },
+  {
+    "id": 67,
+    "categoria": "Humor",
+    "titulo": "Piores nomes possíveis para um animal de estimação"
+  },
+  {
+    "id": 68,
+    "categoria": "Palavras",
+    "titulo": "Palavras que rimam com coração"
+  },
+  {
+    "id": 69,
+    "categoria": "Palavras",
+    "titulo": "Palavras com quatro letras"
+  },
+  {
+    "id": 70,
+    "categoria": "Palavras",
+    "titulo": "Palavras que começam e terminam com a mesma letra"
+  },
+  {
+    "id": 71,
+    "categoria": "Palavras",
+    "titulo": "Palavras difíceis de pronunciar rapidamente"
+  },
+  {
+    "id": 72,
+    "categoria": "Marcas",
+    "titulo": "Marcas de roupas ou calçados"
+  },
+  {
+    "id": 73,
+    "categoria": "Marcas",
+    "titulo": "Marcas de automóveis"
+  },
+  {
+    "id": 74,
+    "categoria": "Marcas",
+    "titulo": "Marcas encontradas em um supermercado"
+  },
+  {
+    "id": 75,
+    "categoria": "Marcas",
+    "titulo": "Marcas que possuem uma cor no logotipo"
+  },
+  {
+    "id": 76,
+    "categoria": "Corpo Humano",
+    "titulo": "Partes do corpo com apenas três letras"
+  },
+  {
+    "id": 77,
+    "categoria": "Corpo Humano",
+    "titulo": "Ossos ou órgãos do corpo humano"
+  },
+  {
+    "id": 78,
+    "categoria": "Corpo Humano",
+    "titulo": "Coisas que fazem o coração bater mais rápido"
+  },
+  {
+    "id": 79,
+    "categoria": "Corpo Humano",
+    "titulo": "Hábitos considerados saudáveis"
+  },
+  {
+    "id": 80,
+    "categoria": "Jogos",
+    "titulo": "Jogos de tabuleiro"
+  },
+  {
+    "id": 81,
+    "categoria": "Jogos",
+    "titulo": "Personagens de videogame"
+  },
+  {
+    "id": 82,
+    "categoria": "Jogos",
+    "titulo": "Jogos que podem ser jogados sem nenhum objeto"
+  },
+  {
+    "id": 83,
+    "categoria": "Jogos",
+    "titulo": "Coisas que fazem alguém perder em um jogo"
+  },
+  {
+    "id": 84,
+    "categoria": "Casa",
+    "titulo": "Objetos que ficam no banheiro"
+  },
+  {
+    "id": 85,
+    "categoria": "Casa",
+    "titulo": "Coisas que podem quebrar facilmente"
+  },
+  {
+    "id": 86,
+    "categoria": "Casa",
+    "titulo": "Coisas escondidas no fundo de uma gaveta"
+  },
+  {
+    "id": 87,
+    "categoria": "Casa",
+    "titulo": "Barulhos que os vizinhos podem fazer"
+  },
+  {
+    "id": 88,
+    "categoria": "Famosos",
+    "titulo": "Celebridades conhecidas por um único nome"
+  },
+  {
+    "id": 89,
+    "categoria": "Famosos",
+    "titulo": "Apresentadores da televisão brasileira"
+  },
+  {
+    "id": 90,
+    "categoria": "Famosos",
+    "titulo": "Pessoas famosas que já interpretaram super-heróis"
+  }
+]
