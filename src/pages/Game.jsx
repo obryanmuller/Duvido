@@ -181,6 +181,11 @@ function Game({
               <button className="button button--primary" type="button" onClick={placeBid}>
                 Apostar {bidDraft}
               </button>
+              {currentBid === 0 && (
+                <button className="button button--skip" type="button" onClick={drawChallenge}>
+                  Pular tema
+                </button>
+              )}
               {currentBid > 0 && (
                 <button className="button button--doubt" type="button" onClick={callDoubt}>
                   Duvido!

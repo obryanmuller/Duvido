@@ -469,5 +469,205 @@
     "id": 90,
     "categoria": "Famosos",
     "titulo": "Pessoas famosas que já interpretaram super-heróis"
+  },
+  {
+    "id": 91,
+    "categoria": "Futebol",
+    "titulo": "Clubes brasileiros da Série A"
+  },
+  {
+    "id": 92,
+    "categoria": "Futebol",
+    "titulo": "Seleções que já venceram a Copa do Mundo"
+  },
+  {
+    "id": 93,
+    "categoria": "Futebol",
+    "titulo": "Jogadores brasileiros campeões da Copa do Mundo"
+  },
+  {
+    "id": 94,
+    "categoria": "Futebol",
+    "titulo": "Clubes que já venceram a Libertadores"
+  },
+  {
+    "id": 95,
+    "categoria": "Futebol",
+    "titulo": "Clubes que já venceram o Mundial de Clubes"
+  },
+  {
+    "id": 96,
+    "categoria": "Futebol",
+    "titulo": "Estádios de futebol do Brasil"
+  },
+  {
+    "id": 97,
+    "categoria": "Futebol",
+    "titulo": "Jogadores que ganharam a Bola de Ouro"
+  },
+  {
+    "id": 98,
+    "categoria": "Futebol",
+    "titulo": "Clubes da Premier League"
+  },
+  {
+    "id": 99,
+    "categoria": "Futebol",
+    "titulo": "Clubes da La Liga"
+  },
+  {
+    "id": 100,
+    "categoria": "Futebol",
+    "titulo": "Clubes da Série B do Campeonato Brasileiro"
+  },
+  {
+    "id": 101,
+    "categoria": "Futebol",
+    "titulo": "Maiores artilheiros da Seleção Brasileira"
+  },
+  {
+    "id": 102,
+    "categoria": "Futebol",
+    "titulo": "Jogadores que atuaram no Barcelona"
+  },
+  {
+    "id": 103,
+    "categoria": "Futebol",
+    "titulo": "Jogadores que atuaram no Real Madrid"
+  },
+  {
+    "id": 104,
+    "categoria": "Futebol",
+    "titulo": "Clubes brasileiros campeões da Copa do Brasil"
+  },
+  {
+    "id": 105,
+    "categoria": "Futebol",
+    "titulo": "Clubes brasileiros campeões do Brasileirão"
+  },
+  {
+    "id": 106,
+    "categoria": "Futebol",
+    "titulo": "Goleiros famosos do futebol"
+  },
+  {
+    "id": 107,
+    "categoria": "Futebol",
+    "titulo": "Atacantes brasileiros famosos"
+  },
+  {
+    "id": 108,
+    "categoria": "Futebol",
+    "titulo": "Zagueiros brasileiros famosos"
+  },
+  {
+    "id": 109,
+    "categoria": "Futebol",
+    "titulo": "Meio-campistas brasileiros famosos"
+  },
+  {
+    "id": 110,
+    "categoria": "Futebol",
+    "titulo": "Técnicos campeões da Copa do Mundo"
+  },
+  {
+    "id": 111,
+    "categoria": "Futebol",
+    "titulo": "Países que já sediaram a Copa do Mundo"
+  },
+  {
+    "id": 112,
+    "categoria": "Futebol",
+    "titulo": "Clubes italianos tradicionais"
+  },
+  {
+    "id": 113,
+    "categoria": "Futebol",
+    "titulo": "Clubes ingleses tradicionais"
+  },
+  {
+    "id": 114,
+    "categoria": "Futebol",
+    "titulo": "Clubes espanhóis tradicionais"
+  },
+  {
+    "id": 115,
+    "categoria": "Futebol",
+    "titulo": "Clubes alemães tradicionais"
+  },
+  {
+    "id": 116,
+    "categoria": "Futebol",
+    "titulo": "Jogadores que já defenderam a Seleção Brasileira"
+  },
+  {
+    "id": 117,
+    "categoria": "Futebol",
+    "titulo": "Apelidos de clubes brasileiros"
+  },
+  {
+    "id": 118,
+    "categoria": "Futebol",
+    "titulo": "Mascotes de clubes brasileiros"
+  },
+  {
+    "id": 119,
+    "categoria": "Futebol",
+    "titulo": "Capitães campeões da Copa do Mundo"
+  },
+  {
+    "id": 120,
+    "categoria": "Futebol",
+    "titulo": "Jogadores brasileiros que atuaram na Premier League"
+  },
+  {
+    "id": 121,
+    "categoria": "Futebol",
+    "titulo": "Jogadores brasileiros que atuaram na Serie A Italiana"
+  },
+  {
+    "id": 122,
+    "categoria": "Futebol",
+    "titulo": "Jogadores brasileiros que atuaram na Bundesliga"
+  },
+  {
+    "id": 123,
+    "categoria": "Futebol",
+    "titulo": "Clubes argentinos tradicionais"
+  },
+  {
+    "id": 124,
+    "categoria": "Futebol",
+    "titulo": "Jogadores que já foram eleitos melhor do mundo pela FIFA"
+  },
+  {
+    "id": 125,
+    "categoria": "Futebol",
+    "titulo": "Árbitros brasileiros famosos"
+  },
+  {
+    "id": 126,
+    "categoria": "Futebol",
+    "titulo": "Estádios que já receberam finais de Copa do Mundo"
+  },
+  {
+    "id": 127,
+    "categoria": "Futebol",
+    "titulo": "Camisas 10 históricos do futebol"
+  },
+  {
+    "id": 128,
+    "categoria": "Futebol",
+    "titulo": "Jogadores brasileiros com mais de 100 jogos pela Seleção"
+  },
+  {
+    "id": 129,
+    "categoria": "Futebol",
+    "titulo": "Clássicos do futebol brasileiro"
+  },
+  {
+    "id": 130,
+    "categoria": "Futebol",
+    "titulo": "Países classificados para a Copa do Mundo de 2026"
   }
 ]

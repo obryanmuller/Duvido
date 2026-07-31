@@ -63,6 +63,39 @@ input:focus-visible {
   z-index: 10;
 }
 
+.site-footer {
+  width: min(1180px, calc(100% - 40px));
+  margin: 0 auto;
+  min-height: 76px;
+  border-top: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  color: var(--muted);
+  font-size: 0.78rem;
+}
+
+.site-footer p {
+  margin: 0;
+}
+
+.site-footer strong {
+  color: var(--ink);
+}
+
+.site-footer__mark {
+  width: 24px;
+  height: 24px;
+  border-radius: 8px 8px 8px 2px;
+  display: grid;
+  place-items: center;
+  background: #eeeaff;
+  color: var(--purple);
+  font-weight: 900;
+  transform: rotate(-4deg);
+}
+
 .brand {
   border: 0;
   background: none;
@@ -795,6 +828,16 @@ input:focus {
   color: white;
   box-shadow: 0 6px 0 #c83d4b;
   font-size: 1rem;
+}
+
+.button--skip {
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  background: rgba(255, 255, 255, 0.1);
+  color: white;
+}
+
+.button--skip:hover {
+  background: rgba(255, 255, 255, 0.18);
 }
 
 .face-off {

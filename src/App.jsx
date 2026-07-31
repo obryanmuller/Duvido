@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import Header from "./components/Header";
+import Footer from "./components/Footer";
 import Home from "./pages/Home";
 import Game from "./pages/Game";
 import Admin from "./pages/Admin";
@@ -131,6 +132,7 @@ function App() {
           />
         )}
       </main>
+      <Footer />
     </div>
   );
 }
