@@ -735,130 +735,21 @@ input:focus {
 .challenge-card__icon { color: var(--purple); font-size: 2.2rem; }
 .game-board__actions { z-index: 1; }
 
-.bidding-card {
-  position: relative;
-  z-index: 2;
-  width: min(670px, 100%);
-  margin-top: -10px;
-  border-radius: 22px;
-  background: #29223f;
-  color: white;
-  padding: 20px;
-  display: grid;
-  grid-template-columns: 1fr auto auto;
-  align-items: center;
-  gap: 20px;
-  box-shadow: 0 14px 30px rgba(22, 12, 65, 0.32);
-}
-
-.bidding-card__status > span {
-  display: block;
-  color: #bdb6d6;
-  font-size: 0.7rem;
-  font-weight: 900;
-  text-transform: uppercase;
-  letter-spacing: 0.1em;
-}
-
-.bidding-card__status > strong {
-  display: block;
-  font-size: 1.2rem;
-}
-
-.bidding-card__status p {
-  margin: 7px 0 0;
-  color: #c9c3dd;
-  font-size: 0.76rem;
-}
-
-.bidding-card__status p strong {
-  color: var(--yellow);
-}
-
-.bid-controls {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-}
-
-.bid-controls button {
-  width: 36px;
-  height: 36px;
-  border: 0;
-  border-radius: 11px;
-  background: rgba(255, 255, 255, 0.12);
-  color: white;
-  font-size: 1.3rem;
-  font-weight: 900;
-}
-
-.bid-controls button:disabled {
-  opacity: 0.25;
-  cursor: not-allowed;
-}
-
-.bid-controls > div {
-  min-width: 58px;
-  text-align: center;
-}
-
-.bid-controls strong {
-  display: block;
-  font-size: 1.8rem;
-  line-height: 0.9;
-}
-
-.bid-controls span {
-  color: #bdb6d6;
-  font-size: 0.62rem;
-}
-
-.bidding-card__actions {
-  display: flex;
-  gap: 8px;
-}
-
-.bidding-card__actions .button {
-  white-space: nowrap;
-  padding: 12px 16px;
-}
-
-.button--doubt {
-  background: var(--coral);
-  color: white;
-  box-shadow: 0 6px 0 #c83d4b;
-  font-size: 1rem;
-}
-
-.button--skip {
+.button--board-skip {
   border: 1px solid rgba(255, 255, 255, 0.25);
   background: rgba(255, 255, 255, 0.1);
   color: white;
 }
 
-.button--skip:hover {
+.button--board-skip:hover {
   background: rgba(255, 255, 255, 0.18);
 }
 
-.face-off {
-  display: grid;
-  grid-template-columns: 1fr auto 1fr;
-  align-items: center;
-  gap: 12px;
-  margin: 25px 0;
-}
-
-.face-off span {
-  border-radius: 16px;
-  background: #f3f0ff;
-  color: var(--purple);
-  padding: 18px 10px;
-  font-weight: 900;
-}
-
-.face-off b {
-  color: var(--coral);
-  font-size: 0.8rem;
+.ready-challenge {
+  margin: 8px 0 14px;
+  color: var(--ink);
+  font-size: clamp(1.4rem, 4vw, 2rem);
+  line-height: 1.15;
 }
 
 .modal-backdrop {
@@ -1028,40 +919,6 @@ input:focus {
 
 .answer-counter--compact {
   margin-bottom: 18px;
-}
-
-.verdict-list {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 12px;
-}
-
-.verdict-list .winner-button {
-  min-height: 112px;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-}
-
-.verdict-list .winner-button span {
-  margin: 0 0 4px;
-  font-size: 1.3rem;
-}
-
-.verdict-list .winner-button small {
-  display: block;
-  margin-top: 5px;
-}
-
-.winner-button--success {
-  background: #e7faf3;
-  color: #16845f;
-}
-
-.winner-button--fail {
-  background: #fff0f1;
-  color: #d33e4c;
 }
 
 .champion__trophy {
@@ -1251,15 +1108,6 @@ input:focus {
   .admin__layout { grid-template-columns: 1fr; }
   .admin__intro { position: static; }
   .admin__intro > p { max-width: 580px; }
-  .bidding-card {
-    grid-template-columns: 1fr auto;
-  }
-  .bidding-card__actions {
-    grid-column: 1 / -1;
-  }
-  .bidding-card__actions .button {
-    flex: 1;
-  }
 }
 
 @media (max-width: 560px) {
@@ -1281,11 +1129,8 @@ input:focus {
   .deck-progress { font-size: 0.66rem; }
   .game-board { min-height: 410px; padding: 28px 15px; border-radius: 23px; }
   .challenge-card { padding: 28px 18px; }
-  .bidding-card { padding: 16px; gap: 14px; }
-  .bidding-card__actions { flex-direction: column; }
   .button-row .button { padding: 12px 13px; font-size: 0.84rem; }
   .modal { border-radius: 23px; padding: 25px 18px; }
-  .verdict-list { grid-template-columns: 1fr; }
   .admin__layout { padding-top: 20px; }
   .stat-card { margin-top: 25px; }
 }

@@ -59,7 +59,7 @@ function Home({ challenges, onStart, onAdmin }) {
             Mas será que <em>sabe mesmo?</em>
           </h1>
           <p>
-            Reúna a galera, faça suas apostas e prove quantas respostas consegue
+            Reúna a galera, sorteie desafios e prove quantas respostas consegue
             dar antes do tempo acabar.
           </p>
           <div className="hero__actions">
@@ -72,7 +72,7 @@ function Home({ challenges, onStart, onAdmin }) {
           </div>
           <div className="how-it-works" aria-label="Como jogar">
             <span><b>1</b> Forme equipes</span>
-            <span><b>2</b> Faça a aposta</span>
+            <span><b>2</b> Sorteie o tema</span>
             <span><b>3</b> Vença o relógio</span>
           </div>
         </section>

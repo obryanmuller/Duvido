@@ -1,5 +1,6 @@
 function AnswerCounter({ count, target, onIncrement, onDecrement, compact = false }) {
-  const reached = count >= target;
+  const hasTarget = Number.isFinite(target);
+  const reached = hasTarget && count >= target;
 
   return (
     <div className={`answer-counter ${compact ? "answer-counter--compact" : ""}`}>
@@ -13,9 +14,11 @@ function AnswerCounter({ count, target, onIncrement, onDecrement, compact = fals
           +
         </button>
       </div>
-      <span>
-        Meta: <b>{target}</b> {reached && "• atingida!"}
-      </span>
+      {hasTarget && (
+        <span>
+          Meta: <b>{target}</b> {reached && "• atingida!"}
+        </span>
+      )}
     </div>
   );
 }

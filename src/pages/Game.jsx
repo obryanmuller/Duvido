@@ -17,73 +17,41 @@ function Game({
   onExit,
 }) {
   const [challenge, setChallenge] = useState(null);
-  const [roundStarterIndex, setRoundStarterIndex] = useState(0);
-  const [bidTurnIndex, setBidTurnIndex] = useState(0);
-  const [currentBid, setCurrentBid] = useState(0);
-  const [bidDraft, setBidDraft] = useState(1);
-  const [lastBidderId, setLastBidderId] = useState(null);
-  const [performerId, setPerformerId] = useState(null);
-  const [doubterId, setDoubterId] = useState(null);
   const [roundReady, setRoundReady] = useState(false);
   const [roundActive, setRoundActive] = useState(false);
   const [roundFinished, setRoundFinished] = useState(false);
   const [answerCount, setAnswerCount] = useState(0);
   const [champion, setChampion] = useState(null);
 
-  const activeTeam = teams[bidTurnIndex];
-  const performer = teams.find((team) => team.id === performerId);
-  const doubter = teams.find((team) => team.id === doubterId);
-  const usedInSelection = usedChallengeIds.filter((id) =>
-    challenges.some(
-      (item) => item.id === id && selectedCategories.includes(item.categoria),
-    ),
-  ).length;
-  const totalInSelection = challenges.filter((item) =>
+  const allowedChallenges = challenges.filter((item) =>
     selectedCategories.includes(item.categoria),
+  );
+  const usedInSelection = usedChallengeIds.filter((id) =>
+    allowedChallenges.some((item) => item.id === id),
   ).length;
-
-  const resetBidding = (starterIndex = roundStarterIndex) => {
-    setBidTurnIndex(starterIndex);
-    setCurrentBid(0);
-    setBidDraft(1);
-    setLastBidderId(null);
-    setPerformerId(null);
-    setDoubterId(null);
-    setAnswerCount(0);
-  };
 
   const drawChallenge = () => {
-    const allowed = challenges.filter((item) =>
-      selectedCategories.includes(item.categoria),
+    let available = allowedChallenges.filter(
+      (item) => !usedChallengeIds.includes(item.id),
     );
-    let available = allowed.filter((item) => !usedChallengeIds.includes(item.id));
     const deckWasReset = available.length === 0;
 
-    if (deckWasReset) {
-      available = allowed;
-    }
+    if (deckWasReset) available = allowedChallenges;
 
     const drawn = available[Math.floor(Math.random() * available.length)];
     setUsedChallengeIds((current) =>
       deckWasReset
         ? [drawn.id]
-        : [...current.filter((id) => allowed.some((item) => item.id === id)), drawn.id],
+        : [
+            ...current.filter((id) =>
+              allowedChallenges.some((item) => item.id === id),
+            ),
+            drawn.id,
+          ],
     );
     setChallenge(drawn);
-    resetBidding();
-  };
-
-  const placeBid = () => {
-    setCurrentBid(bidDraft);
-    setLastBidderId(activeTeam.id);
-    setBidTurnIndex((current) => (current + 1) % teams.length);
-    setBidDraft(bidDraft + 1);
-  };
-
-  const callDoubt = () => {
-    setPerformerId(lastBidderId);
-    setDoubterId(activeTeam.id);
-    setRoundReady(true);
+    setAnswerCount(0);
+    setRoundFinished(false);
   };
 
   const finishRound = useCallback(() => {
@@ -92,11 +60,9 @@ function Game({
   }, []);
 
   const prepareNextRound = () => {
-    const nextStarter = (roundStarterIndex + 1) % teams.length;
-    setRoundStarterIndex(nextStarter);
-    resetBidding(nextStarter);
     setRoundFinished(false);
     setChallenge(null);
+    setAnswerCount(0);
   };
 
   const awardPoint = (teamId) => {
@@ -122,90 +88,62 @@ function Game({
     setUsedChallengeIds([]);
     setChampion(null);
     setChallenge(null);
-    setRoundStarterIndex(0);
-    resetBidding(0);
+    setRoundFinished(false);
+    setAnswerCount(0);
   };
 
   return (
     <div className="game page">
       <div className="game__topline">
-        <button className="back-button" type="button" onClick={onExit}>← Sair da partida</button>
+        <button className="back-button" type="button" onClick={onExit}>
+          ← Sair da partida
+        </button>
         <div className="game-status">
           <span className="round-pill">Meta: {targetScore} pontos</span>
-          <span className="deck-progress">{usedInSelection}/{totalInSelection} desafios usados</span>
+          <span className="deck-progress">
+            {usedInSelection}/{allowedChallenges.length} desafios usados
+          </span>
         </div>
       </div>
+
       <ScoreBoard teams={teams} />
 
       <section className="game-board">
         <ChallengeCard challenge={challenge} />
-
-        {!challenge ? (
-          <div className="game-board__actions">
-            <button className="button button--primary button--large" type="button" onClick={drawChallenge}>
+        <div className="game-board__actions">
+          {!challenge ? (
+            <button
+              className="button button--primary button--large"
+              type="button"
+              onClick={drawChallenge}
+            >
               ✦ Sortear desafio
             </button>
-          </div>
-        ) : (
-          <section className="bidding-card">
-            <div className="bidding-card__status">
-              <span>Vez de</span>
-              <strong>{activeTeam.name}</strong>
-              {currentBid > 0 && (
-                <p>
-                  <b>{teams.find((team) => team.id === lastBidderId)?.name}</b> apostou
-                  {" "}<strong>{currentBid}</strong> respostas
-                </p>
-              )}
-            </div>
-
-            <div className="bid-controls">
+          ) : (
+            <>
               <button
+                className="button button--primary button--large"
                 type="button"
-                onClick={() => setBidDraft((current) => Math.max(currentBid + 1, current - 1))}
-                disabled={bidDraft <= currentBid + 1}
-                aria-label="Diminuir aposta"
+                onClick={() => setRoundReady(true)}
               >
-                −
+                Iniciar rodada <span>→</span>
               </button>
-              <div>
-                <strong>{bidDraft}</strong>
-                <span>respostas</span>
-              </div>
-              <button type="button" onClick={() => setBidDraft((current) => current + 1)} aria-label="Aumentar aposta">
-                +
+              <button
+                className="button button--board-skip"
+                type="button"
+                onClick={drawChallenge}
+              >
+                Pular tema
               </button>
-            </div>
-
-            <div className="bidding-card__actions">
-              <button className="button button--primary" type="button" onClick={placeBid}>
-                Apostar {bidDraft}
-              </button>
-              {currentBid === 0 && (
-                <button className="button button--skip" type="button" onClick={drawChallenge}>
-                  Pular tema
-                </button>
-              )}
-              {currentBid > 0 && (
-                <button className="button button--doubt" type="button" onClick={callDoubt}>
-                  Duvido!
-                </button>
-              )}
-            </div>
-          </section>
-        )}
+            </>
+          )}
+        </div>
       </section>
 
-      <Modal isOpen={roundReady} title={`${performer?.name} foi desafiada!`}>
-        <p>
-          <strong>{doubter?.name}</strong> duvidou da aposta de{" "}
-          <strong>{currentBid} respostas</strong>.
-        </p>
-        <div className="face-off">
-          <span>{performer?.name}</span>
-          <b>VS</b>
-          <span>{doubter?.name}</span>
-        </div>
+      <Modal isOpen={roundReady} title="Todos prontos?">
+        <p className="modal__category">{challenge?.categoria}</p>
+        <h3 className="ready-challenge">{challenge?.titulo}</h3>
+        <p>Escolham quem vai responder e preparem o cronômetro.</p>
         <button
           className="button button--primary button--large button--full"
           type="button"
@@ -214,50 +152,69 @@ function Game({
             setRoundActive(true);
           }}
         >
-          Iniciar {roundDuration} segundos
+          Começar {roundDuration} segundos
         </button>
       </Modal>
 
       <Modal isOpen={roundActive} title={challenge?.titulo}>
-        <p className="modal__category">{challenge?.categoria} • Meta de {currentBid}</p>
-        <Timer duration={roundDuration} onFinish={finishRound} onEnd={finishRound} />
+        <p className="modal__category">{challenge?.categoria}</p>
+        <Timer
+          duration={roundDuration}
+          onFinish={finishRound}
+          onEnd={finishRound}
+        />
         <AnswerCounter
           count={answerCount}
-          target={currentBid}
           onIncrement={() => setAnswerCount((current) => current + 1)}
-          onDecrement={() => setAnswerCount((current) => Math.max(0, current - 1))}
+          onDecrement={() =>
+            setAnswerCount((current) => Math.max(0, current - 1))
+          }
         />
       </Modal>
 
-      <Modal isOpen={roundFinished} title="Hora do veredito!">
-        <p>Conversem sobre as respostas e decidam se a aposta valeu.</p>
+      <Modal isOpen={roundFinished} title="Tempo encerrado!">
+        <p>Conversem sobre as respostas e decidam quem leva o ponto.</p>
         <AnswerCounter
           count={answerCount}
-          target={currentBid}
           compact
           onIncrement={() => setAnswerCount((current) => current + 1)}
-          onDecrement={() => setAnswerCount((current) => Math.max(0, current - 1))}
+          onDecrement={() =>
+            setAnswerCount((current) => Math.max(0, current - 1))
+          }
         />
-        <div className="verdict-list">
-          <button className="winner-button winner-button--success" type="button" onClick={() => awardPoint(performerId)}>
-            <span>✓</span>
-            <b>Aposta cumprida</b>
-            <small>+1 para {performer?.name}</small>
-          </button>
-          <button className="winner-button winner-button--fail" type="button" onClick={() => awardPoint(doubterId)}>
-            <span>!</span>
-            <b>Não conseguiu</b>
-            <small>+1 para {doubter?.name}</small>
-          </button>
+        <div className="winner-list">
+          {teams.map((team, index) => (
+            <button
+              className={`winner-button winner-button--${index + 1}`}
+              type="button"
+              key={team.id}
+              onClick={() => awardPoint(team.id)}
+            >
+              <span>+1</span> Dar ponto para {team.name}
+            </button>
+          ))}
         </div>
+        <button
+          className="button button--ghost"
+          type="button"
+          onClick={prepareNextRound}
+        >
+          Ninguém pontuou
+        </button>
       </Modal>
 
       <Modal isOpen={Boolean(champion)} title={`${champion?.name} venceu!`}>
         <div className="champion">
           <span className="champion__trophy">🏆</span>
-          <p>Campeã com <strong>{champion?.score} pontos</strong></p>
+          <p>
+            Campeã com <strong>{champion?.score} pontos</strong>
+          </p>
           <div className="champion__actions">
-            <button className="button button--primary button--large" type="button" onClick={restartGame}>
+            <button
+              className="button button--primary button--large"
+              type="button"
+              onClick={restartGame}
+            >
               Jogar revanche
             </button>
             <button className="button button--ghost" type="button" onClick={onExit}>
