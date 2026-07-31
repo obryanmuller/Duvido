@@ -6,6 +6,8 @@ function Home({ challenges, onStart, onAdmin }) {
   const [setupOpen, setSetupOpen] = useState(false);
   const [teamCount, setTeamCount] = useState(2);
   const [teamNames, setTeamNames] = useState(defaultNames);
+  const [targetScore, setTargetScore] = useState(5);
+  const [roundDuration, setRoundDuration] = useState(60);
   const categories = useMemo(
     () => [...new Set(challenges.map((challenge) => challenge.categoria))].sort(),
     [challenges],
@@ -24,7 +26,8 @@ function Home({ challenges, onStart, onAdmin }) {
     event.preventDefault();
     if (selectedCategories.length === 0) return;
     const names = teamNames.slice(0, teamCount).map((name, index) => name.trim() || defaultNames[index]);
-    onStart(names, selectedCategories);
+    const safeDuration = Math.min(300, Math.max(10, Number(roundDuration) || 60));
+    onStart(names, selectedCategories, targetScore, safeDuration);
   };
 
   const toggleCategory = (category) => {
@@ -112,6 +115,56 @@ function Home({ challenges, onStart, onAdmin }) {
                 </label>
               ))}
             </div>
+            <fieldset>
+              <legend>Primeira equipe a chegar em</legend>
+              <div className="score-target">
+                {[5, 7, 10].map((score) => (
+                  <button
+                    className={targetScore === score ? "selected" : ""}
+                    type="button"
+                    key={score}
+                    onClick={() => setTargetScore(score)}
+                  >
+                    <strong>{score}</strong>
+                    <span>pontos</span>
+                  </button>
+                ))}
+              </div>
+            </fieldset>
+            <fieldset>
+              <legend>Tempo de cada rodada</legend>
+              <div className="timer-options">
+                {[30, 45, 60, 90].map((seconds) => (
+                  <button
+                    className={roundDuration === seconds ? "selected" : ""}
+                    type="button"
+                    key={seconds}
+                    onClick={() => setRoundDuration(seconds)}
+                  >
+                    {seconds}s
+                  </button>
+                ))}
+              </div>
+              <label className="custom-time">
+                Ou personalize
+                <span>
+                  <input
+                    type="number"
+                    min="10"
+                    max="300"
+                    value={roundDuration}
+                    onChange={(event) => setRoundDuration(Number(event.target.value))}
+                    onBlur={() =>
+                      setRoundDuration((current) =>
+                        Math.min(300, Math.max(10, Number(current) || 60)),
+                      )
+                    }
+                  />
+                  segundos
+                </span>
+              </label>
+              <p className="field-hint">Escolha um tempo entre 10 segundos e 5 minutos.</p>
+            </fieldset>
             <fieldset className="category-selector">
               <div className="category-selector__heading">
                 <legend>Categorias da partida</legend>
