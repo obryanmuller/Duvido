@@ -337,16 +337,14 @@ input:focus-visible {
 }
 
 .section-heading h1,
-.section-heading h2,
-.admin__intro h1 {
+.section-heading h2 {
   margin: 10px 0 6px;
   font-size: clamp(2rem, 5vw, 3.4rem);
   line-height: 1;
   letter-spacing: -0.045em;
 }
 
-.section-heading p,
-.admin__intro > p {
+.section-heading p {
   color: var(--muted);
 }
 
@@ -422,6 +420,55 @@ label {
   border-color: var(--purple);
   background: #f0edff;
   color: var(--purple);
+}
+
+.difficulty-options {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 9px;
+  margin-top: 10px;
+}
+
+.difficulty-option {
+  min-width: 0;
+  border: 2px solid var(--border);
+  border-radius: 14px;
+  background: white;
+  color: var(--muted);
+  padding: 12px 8px;
+  transition: 0.2s;
+}
+
+.difficulty-option span,
+.difficulty-option small {
+  display: block;
+}
+
+.difficulty-option span {
+  font-weight: 900;
+}
+
+.difficulty-option small {
+  margin-top: 2px;
+  font-size: 0.65rem;
+}
+
+.difficulty-option--facil.selected {
+  border-color: var(--green);
+  background: #e7faf3;
+  color: #14805b;
+}
+
+.difficulty-option--medio.selected {
+  border-color: var(--yellow);
+  background: #fff7dc;
+  color: #8c6800;
+}
+
+.difficulty-option--dificil.selected {
+  border-color: var(--coral);
+  background: #fff0f1;
+  color: #c83d4b;
 }
 
 .custom-time {
@@ -705,6 +752,38 @@ input:focus {
   letter-spacing: 0.09em;
 }
 
+.challenge-card__tags {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.difficulty-badge {
+  border-radius: 99px;
+  padding: 7px 13px;
+  font-size: 0.76rem;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 0.09em;
+}
+
+.difficulty-badge--facil {
+  background: #e7faf3;
+  color: #14805b;
+}
+
+.difficulty-badge--medio {
+  background: #fff0c6;
+  color: #8c6800;
+}
+
+.difficulty-badge--dificil {
+  background: #fff0f1;
+  color: #c83d4b;
+}
+
 .challenge-card__label {
   margin: 24px 0 6px;
   color: var(--muted);
@@ -966,154 +1045,19 @@ input:focus {
 .winner-button--3 { background: #fff6da; color: #927013; }
 .winner-button--4 { background: #e7faf3; color: #16845f; }
 
-.admin__layout {
-  display: grid;
-  grid-template-columns: minmax(250px, 0.75fr) minmax(480px, 1.25fr);
-  gap: clamp(28px, 6vw, 80px);
-  align-items: start;
-  padding-top: 35px;
-}
-
-.admin__intro {
-  position: sticky;
-  top: 25px;
-}
-
-.admin__intro h1 {
-  margin: 18px 0;
-}
-
-.admin__intro > p {
-  font-size: 1.05rem;
-  line-height: 1.6;
-}
-
-.stat-card {
-  margin: 35px 0 18px;
-  background: var(--purple);
-  color: white;
-  border-radius: 22px;
-  padding: 22px;
-  display: flex;
-  align-items: center;
-  gap: 16px;
-  box-shadow: 0 11px 0 var(--purple-dark);
-}
-
-.stat-card strong {
-  font-size: 2.6rem;
-}
-
-.stat-card span {
-  font-size: 0.86rem;
-  font-weight: 800;
-}
-
-.memory-note {
-  font-size: 0.8rem !important;
-}
-
-.admin-form {
-  padding: clamp(24px, 5vw, 42px);
-}
-
-.admin-form h2 {
-  margin: 0 0 26px;
-  font-size: 1.8rem;
-}
-
-.admin-form label {
-  margin-bottom: 18px;
-}
-
-.answers-fieldset {
-  border-top: 1px solid var(--border);
-  padding-top: 24px;
-}
-
-.answers-fieldset legend {
-  transform: translateY(13px);
-  background: white;
-  padding-right: 12px;
-}
-
-.optional-label {
-  margin-left: 5px;
-  border-radius: 999px;
-  background: #eeeaff;
-  color: var(--purple);
-  padding: 4px 8px;
-  font-size: 0.65rem;
-  text-transform: uppercase;
-  letter-spacing: 0.07em;
-}
-
 .field-hint {
   margin: 20px 0 8px;
   color: var(--muted);
   font-size: 0.82rem;
 }
 
-.answer-list {
-  display: grid;
-  gap: 10px;
-  margin: 14px 0;
-}
-
-.answer-input {
-  display: grid;
-  grid-template-columns: 30px 1fr 36px;
-  gap: 8px;
-  align-items: center;
-}
-
-.answer-input > span {
-  font-size: 0.8rem;
-  color: var(--muted);
-  font-weight: 900;
-  text-align: center;
-}
-
-.answer-input input { margin: 0; }
-
-.answer-input button {
-  border: 0;
-  background: #fff0f1;
-  color: var(--coral);
-  border-radius: 10px;
-  height: 36px;
-  font-size: 1.2rem;
-}
-
-.add-answer-button {
-  border: 0;
-  background: transparent;
-  color: var(--purple);
-  padding: 8px 0;
-  font-weight: 900;
-}
-
-.success-message {
-  background: #e7faf3;
-  color: #13805b;
-  border-radius: 12px;
-  padding: 11px;
-  text-align: center;
-  font-weight: 800;
-  animation: fade-in 0.3s ease;
-}
-
 @media (max-width: 800px) {
   .scoreboard__grid { grid-template-columns: repeat(2, 1fr); }
-  .admin__layout { grid-template-columns: 1fr; }
-  .admin__intro { position: static; }
-  .admin__intro > p { max-width: 580px; }
 }
 
 @media (max-width: 560px) {
   .site-header { width: calc(100% - 28px); min-height: 76px; }
   .page { width: calc(100% - 28px); padding-bottom: 35px; }
-  .header-nav .text-button:first-child { display: none; }
   .hero h1 { font-size: clamp(2.8rem, 15vw, 4.5rem); }
   .hero__actions { flex-direction: column; }
   .hero__actions .button { width: 100%; }
@@ -1131,8 +1075,6 @@ input:focus {
   .challenge-card { padding: 28px 18px; }
   .button-row .button { padding: 12px 13px; font-size: 0.84rem; }
   .modal { border-radius: 23px; padding: 25px 18px; }
-  .admin__layout { padding-top: 20px; }
-  .stat-card { margin-top: 25px; }
 }
 
 @media (prefers-reduced-motion: reduce) {

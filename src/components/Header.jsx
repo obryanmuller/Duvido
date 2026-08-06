@@ -1,4 +1,4 @@
-function Header({ compact = false, onHome, onAdmin }) {
+function Header({ compact = false, onHome }) {
   return (
     <header className={`site-header ${compact ? "site-header--compact" : ""}`}>
       <button className="brand" type="button" onClick={onHome} aria-label="Ir para o início">
@@ -9,9 +9,6 @@ function Header({ compact = false, onHome, onAdmin }) {
         <nav className="header-nav" aria-label="Navegação principal">
           <button className="text-button" type="button" onClick={onHome}>
             Início
-          </button>
-          <button className="text-button" type="button" onClick={onAdmin}>
-            Desafios
           </button>
         </nav>
       )}

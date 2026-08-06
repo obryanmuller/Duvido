@@ -1,8 +1,9 @@
 import { useMemo, useState } from "react";
 
 const defaultNames = ["Equipe Azul", "Equipe Vermelha", "Equipe Amarela", "Equipe Verde"];
+const difficulties = ["Fácil", "Médio", "Difícil"];
 
-function Home({ challenges, onStart, onAdmin }) {
+function Home({ challenges, onStart }) {
   const [setupOpen, setSetupOpen] = useState(false);
   const [teamCount, setTeamCount] = useState(2);
   const [teamNames, setTeamNames] = useState(defaultNames);
@@ -15,6 +16,27 @@ function Home({ challenges, onStart, onAdmin }) {
   const [selectedCategories, setSelectedCategories] = useState(() => [
     ...new Set(challenges.map((challenge) => challenge.categoria)),
   ]);
+  const [selectedDifficulties, setSelectedDifficulties] = useState(difficulties);
+  const difficultyTotals = useMemo(
+    () =>
+      Object.fromEntries(
+        difficulties.map((difficulty) => [
+          difficulty,
+          challenges.filter((challenge) => challenge.dificuldade === difficulty)
+            .length,
+        ]),
+      ),
+    [challenges],
+  );
+  const availableChallengeCount = useMemo(
+    () =>
+      challenges.filter(
+        (challenge) =>
+          selectedCategories.includes(challenge.categoria) &&
+          selectedDifficulties.includes(challenge.dificuldade),
+      ).length,
+    [challenges, selectedCategories, selectedDifficulties],
+  );
 
   const updateTeamName = (index, value) => {
     setTeamNames((current) =>
@@ -24,10 +46,22 @@ function Home({ challenges, onStart, onAdmin }) {
 
   const submit = (event) => {
     event.preventDefault();
-    if (selectedCategories.length === 0) return;
+    if (
+      selectedCategories.length === 0 ||
+      selectedDifficulties.length === 0 ||
+      availableChallengeCount === 0
+    ) {
+      return;
+    }
     const names = teamNames.slice(0, teamCount).map((name, index) => name.trim() || defaultNames[index]);
     const safeDuration = Math.min(300, Math.max(10, Number(roundDuration) || 60));
-    onStart(names, selectedCategories, targetScore, safeDuration);
+    onStart(
+      names,
+      selectedCategories,
+      selectedDifficulties,
+      targetScore,
+      safeDuration,
+    );
   };
 
   const toggleCategory = (category) => {
@@ -42,6 +76,14 @@ function Home({ challenges, onStart, onAdmin }) {
 
   const toggleAllCategories = () => {
     setSelectedCategories(allCategoriesSelected ? [] : categories);
+  };
+
+  const toggleDifficulty = (difficulty) => {
+    setSelectedDifficulties((current) =>
+      current.includes(difficulty)
+        ? current.filter((item) => item !== difficulty)
+        : [...current, difficulty],
+    );
   };
 
   return (
@@ -65,9 +107,6 @@ function Home({ challenges, onStart, onAdmin }) {
           <div className="hero__actions">
             <button className="button button--primary button--large" type="button" onClick={() => setSetupOpen(true)}>
               Nova partida <span>→</span>
-            </button>
-            <button className="button button--ghost button--large" type="button" onClick={onAdmin}>
-              Gerenciar desafios
             </button>
           </div>
           <div className="how-it-works" aria-label="Como jogar">
@@ -165,6 +204,34 @@ function Home({ challenges, onStart, onAdmin }) {
               </label>
               <p className="field-hint">Escolha um tempo entre 10 segundos e 5 minutos.</p>
             </fieldset>
+            <fieldset>
+              <legend>Dificuldade dos desafios</legend>
+              <p className="field-hint">
+                Misture os níveis ou escolha o ritmo ideal para o grupo.
+              </p>
+              <div className="difficulty-options">
+                {difficulties.map((difficulty) => {
+                  const selected = selectedDifficulties.includes(difficulty);
+                  return (
+                    <button
+                      className={`difficulty-option difficulty-option--${difficulty.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "")} ${selected ? "selected" : ""}`}
+                      type="button"
+                      key={difficulty}
+                      onClick={() => toggleDifficulty(difficulty)}
+                      aria-pressed={selected}
+                    >
+                      <span>{difficulty}</span>
+                      <small>{difficultyTotals[difficulty]} desafios</small>
+                    </button>
+                  );
+                })}
+              </div>
+              {selectedDifficulties.length === 0 && (
+                <strong className="selection-count selection-count--error">
+                  Selecione ao menos uma dificuldade
+                </strong>
+              )}
+            </fieldset>
             <fieldset className="category-selector">
               <div className="category-selector__heading">
                 <legend>Categorias da partida</legend>
@@ -195,11 +262,29 @@ function Home({ challenges, onStart, onAdmin }) {
                   ? "Selecione ao menos uma categoria"
                   : `${selectedCategories.length} de ${categories.length} categorias selecionadas`}
               </strong>
+              {selectedCategories.length > 0 &&
+                selectedDifficulties.length > 0 && (
+                  <strong
+                    className={`selection-count ${
+                      availableChallengeCount === 0
+                        ? "selection-count--error"
+                        : ""
+                    }`}
+                  >
+                    {availableChallengeCount === 0
+                      ? "Essa combinação não possui desafios"
+                      : `${availableChallengeCount} desafios entrarão no sorteio`}
+                  </strong>
+                )}
             </fieldset>
             <button
               className="button button--primary button--large button--full"
               type="submit"
-              disabled={selectedCategories.length === 0}
+              disabled={
+                selectedCategories.length === 0 ||
+                selectedDifficulties.length === 0 ||
+                availableChallengeCount === 0
+              }
             >
               Começar o jogo <span>→</span>
             </button>

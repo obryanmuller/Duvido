@@ -3,671 +3,6201 @@
     "id": 1,
     "categoria": "Geografia",
     "titulo": "Países que começam com B",
+    "dificuldade": "Difícil",
     "respostas": ["Brasil", "Bolívia", "Bélgica", "Belarus", "Belize", "Bahamas", "Bahrein", "Bangladesh", "Barbados", "Benin", "Butão", "Botsuana", "Brunei", "Bulgária"]
   },
   {
     "id": 2,
     "categoria": "Geografia",
     "titulo": "Capitais da América do Sul",
+    "dificuldade": "Difícil",
     "respostas": ["Brasília", "Buenos Aires", "Montevidéu", "Assunção", "Santiago", "Lima", "Quito", "Bogotá", "Caracas", "Georgetown", "Paramaribo", "Sucre"]
   },
   {
     "id": 3,
     "categoria": "Geografia",
     "titulo": "Estados brasileiros com litoral",
+    "dificuldade": "Médio",
     "respostas": ["Amapá", "Pará", "Maranhão", "Piauí", "Ceará", "Rio Grande do Norte", "Paraíba", "Pernambuco", "Alagoas", "Sergipe", "Bahia", "Espírito Santo", "Rio de Janeiro", "São Paulo", "Paraná", "Santa Catarina", "Rio Grande do Sul"]
   },
   {
     "id": 4,
     "categoria": "Geografia",
     "titulo": "Países da Europa",
+    "dificuldade": "Médio",
     "respostas": ["Portugal", "Espanha", "França", "Itália", "Alemanha", "Bélgica", "Holanda", "Suíça", "Áustria", "Polônia", "Grécia", "Noruega", "Suécia", "Finlândia", "Irlanda"]
   },
   {
     "id": 5,
     "categoria": "Animais",
     "titulo": "Animais que vivem no mar",
+    "dificuldade": "Médio",
     "respostas": ["Tubarão", "Baleia", "Golfinho", "Polvo", "Lula", "Foca", "Morsa", "Arraia", "Cavalo-marinho", "Água-viva", "Estrela-do-mar", "Caranguejo"]
   },
   {
     "id": 6,
     "categoria": "Animais",
     "titulo": "Animais que começam com C",
+    "dificuldade": "Médio",
     "respostas": ["Cachorro", "Cavalo", "Camelo", "Canguru", "Capivara", "Castor", "Cobra", "Coelho", "Coruja", "Crocodilo", "Chimpanzé", "Caranguejo"]
   },
   {
     "id": 7,
     "categoria": "Animais",
     "titulo": "Aves que você conhece",
+    "dificuldade": "Fácil",
     "respostas": ["Águia", "Arara", "Avestruz", "Beija-flor", "Bem-te-vi", "Canário", "Coruja", "Flamingo", "Galinha", "Papagaio", "Pato", "Pinguim", "Sabiá", "Tucano"]
   },
   {
     "id": 8,
     "categoria": "Filmes",
     "titulo": "Filmes da Disney ou Pixar",
+    "dificuldade": "Médio",
     "respostas": ["Toy Story", "Carros", "Up", "Procurando Nemo", "Os Incríveis", "Ratatouille", "Moana", "Frozen", "Encanto", "Aladdin", "Mulan", "O Rei Leão", "Divertida Mente", "Coco"]
   },
   {
     "id": 9,
     "categoria": "Filmes",
     "titulo": "Filmes com super-heróis",
+    "dificuldade": "Médio",
     "respostas": ["Homem-Aranha", "Batman", "Superman", "Mulher-Maravilha", "Aquaman", "Vingadores", "Pantera Negra", "Homem de Ferro", "Thor", "Capitão América", "Deadpool", "Doutor Estranho"]
   },
   {
     "id": 10,
     "categoria": "Filmes",
     "titulo": "Filmes que ganharam continuação",
+    "dificuldade": "Médio",
     "respostas": ["Avatar", "Toy Story", "Frozen", "Shrek", "Matrix", "Rocky", "Creed", "Jurassic Park", "De Volta para o Futuro", "John Wick", "Missão Impossível", "Harry Potter"]
   },
   {
     "id": 11,
     "categoria": "Comidas",
     "titulo": "Sabores de pizza",
+    "dificuldade": "Médio",
     "respostas": ["Calabresa", "Mussarela", "Margherita", "Portuguesa", "Quatro queijos", "Frango com catupiry", "Pepperoni", "Napolitana", "Atum", "Palmito", "Brócolis", "Chocolate"]
   },
   {
     "id": 12,
     "categoria": "Comidas",
     "titulo": "Frutas tropicais",
+    "dificuldade": "Médio",
     "respostas": ["Abacaxi", "Manga", "Maracujá", "Coco", "Banana", "Mamão", "Goiaba", "Acerola", "Caju", "Carambola", "Graviola", "Pitanga"]
   },
   {
     "id": 13,
     "categoria": "Comidas",
     "titulo": "Pratos típicos brasileiros",
+    "dificuldade": "Médio",
     "respostas": ["Feijoada", "Acarajé", "Moqueca", "Baião de dois", "Pão de queijo", "Vatapá", "Tacacá", "Barreado", "Virado à paulista", "Arroz carreteiro", "Bobó de camarão"]
   },
   {
     "id": 14,
     "categoria": "Comidas",
     "titulo": "Doces de festa",
+    "dificuldade": "Médio",
     "respostas": ["Brigadeiro", "Beijinho", "Cajuzinho", "Olho de sogra", "Quindim", "Bicho de pé", "Camafeu", "Doce de leite", "Paçoca", "Pé de moleque", "Cupcake"]
   },
   {
     "id": 15,
     "categoria": "Esportes",
     "titulo": "Esportes com bola",
+    "dificuldade": "Médio",
     "respostas": ["Futebol", "Basquete", "Vôlei", "Tênis", "Handebol", "Rugby", "Beisebol", "Golfe", "Polo aquático", "Futsal", "Queimada", "Críquete"]
   },
   {
     "id": 16,
     "categoria": "Esportes",
     "titulo": "Times brasileiros de futebol",
+    "dificuldade": "Médio",
     "respostas": ["Flamengo", "Corinthians", "Palmeiras", "Santos", "São Paulo", "Vasco", "Fluminense", "Botafogo", "Grêmio", "Internacional", "Cruzeiro", "Atlético Mineiro", "Bahia", "Fortaleza"]
   },
   {
     "id": 17,
     "categoria": "Esportes",
     "titulo": "Modalidades olímpicas",
+    "dificuldade": "Médio",
     "respostas": ["Atletismo", "Natação", "Ginástica", "Judô", "Boxe", "Esgrima", "Ciclismo", "Remo", "Vela", "Triatlo", "Skate", "Surfe", "Taekwondo"]
   },
   {
     "id": 18,
     "categoria": "Música",
     "titulo": "Instrumentos musicais",
+    "dificuldade": "Médio",
     "respostas": ["Violão", "Guitarra", "Piano", "Teclado", "Bateria", "Baixo", "Violino", "Flauta", "Saxofone", "Trompete", "Acordeão", "Pandeiro", "Cavaquinho"]
   },
   {
     "id": 19,
     "categoria": "Música",
     "titulo": "Cantores brasileiros",
+    "dificuldade": "Médio",
     "respostas": ["Caetano Veloso", "Gilberto Gil", "Gal Costa", "Rita Lee", "Roberto Carlos", "Marisa Monte", "Djavan", "Ivete Sangalo", "Anitta", "Ludmilla", "Seu Jorge", "Elis Regina"]
   },
   {
     "id": 20,
     "categoria": "Música",
     "titulo": "Gêneros musicais",
+    "dificuldade": "Médio",
     "respostas": ["Rock", "Pop", "Samba", "Pagode", "Sertanejo", "Funk", "Jazz", "Blues", "Forró", "Reggae", "Rap", "MPB", "Eletrônica", "Clássica"]
   },
   {
     "id": 21,
     "categoria": "Música",
     "titulo": "Bandas internacionais",
+    "dificuldade": "Médio",
     "respostas": ["Beatles", "Queen", "Coldplay", "U2", "Metallica", "Nirvana", "Oasis", "ABBA", "Maroon 5", "Imagine Dragons", "Foo Fighters", "Radiohead"]
   },
   {
     "id": 22,
     "categoria": "Tecnologia",
-    "titulo": "Aplicativos que quase todo mundo tem no celular"
+    "titulo": "Aplicativos que quase todo mundo tem no celular",
+    "dificuldade": "Médio"
   },
   {
     "id": 23,
     "categoria": "Tecnologia",
-    "titulo": "Coisas que você pode fazer com um smartphone"
+    "titulo": "Coisas que você pode fazer com um smartphone",
+    "dificuldade": "Médio"
   },
   {
     "id": 24,
     "categoria": "Tecnologia",
-    "titulo": "Marcas de eletrônicos"
+    "titulo": "Marcas de eletrônicos",
+    "dificuldade": "Médio"
   },
   {
     "id": 25,
     "categoria": "Tecnologia",
-    "titulo": "Termos relacionados à internet"
+    "titulo": "Termos relacionados à internet",
+    "dificuldade": "Médio"
   },
   {
     "id": 26,
     "categoria": "Tecnologia",
-    "titulo": "Coisas que usam inteligência artificial"
+    "titulo": "Coisas que usam inteligência artificial",
+    "dificuldade": "Médio"
   },
   {
     "id": 27,
     "categoria": "Cotidiano",
-    "titulo": "Coisas que você faz antes de dormir"
+    "titulo": "Coisas que você faz antes de dormir",
+    "dificuldade": "Fácil"
   },
   {
     "id": 28,
     "categoria": "Cotidiano",
-    "titulo": "Objetos encontrados em uma cozinha"
+    "titulo": "Objetos encontrados em uma cozinha",
+    "dificuldade": "Fácil"
   },
   {
     "id": 29,
     "categoria": "Cotidiano",
-    "titulo": "Desculpas para chegar atrasado"
+    "titulo": "Desculpas para chegar atrasado",
+    "dificuldade": "Fácil"
   },
   {
     "id": 30,
     "categoria": "Cotidiano",
-    "titulo": "Coisas que sempre somem dentro de casa"
+    "titulo": "Coisas que sempre somem dentro de casa",
+    "dificuldade": "Fácil"
   },
   {
     "id": 31,
     "categoria": "Cotidiano",
-    "titulo": "Motivos para cancelar um compromisso"
+    "titulo": "Motivos para cancelar um compromisso",
+    "dificuldade": "Fácil"
   },
   {
     "id": 32,
     "categoria": "História",
-    "titulo": "Personagens históricos famosos"
+    "titulo": "Personagens históricos famosos",
+    "dificuldade": "Médio"
   },
   {
     "id": 33,
     "categoria": "História",
-    "titulo": "Civilizações da Antiguidade"
+    "titulo": "Civilizações da Antiguidade",
+    "dificuldade": "Difícil"
   },
   {
     "id": 34,
     "categoria": "História",
-    "titulo": "Invenções que mudaram o mundo"
+    "titulo": "Invenções que mudaram o mundo",
+    "dificuldade": "Médio"
   },
   {
     "id": 35,
     "categoria": "História",
-    "titulo": "Acontecimentos históricos do Brasil"
+    "titulo": "Acontecimentos históricos do Brasil",
+    "dificuldade": "Médio"
   },
   {
     "id": 36,
     "categoria": "Séries",
-    "titulo": "Séries que todo mundo já comentou"
+    "titulo": "Séries que todo mundo já comentou",
+    "dificuldade": "Médio"
   },
   {
     "id": 37,
     "categoria": "Séries",
-    "titulo": "Personagens de séries de comédia"
+    "titulo": "Personagens de séries de comédia",
+    "dificuldade": "Médio"
   },
   {
     "id": 38,
     "categoria": "Séries",
-    "titulo": "Séries disponíveis em serviços de streaming"
+    "titulo": "Séries disponíveis em serviços de streaming",
+    "dificuldade": "Médio"
   },
   {
     "id": 39,
     "categoria": "Séries",
-    "titulo": "Séries com mais de cinco temporadas"
+    "titulo": "Séries com mais de cinco temporadas",
+    "dificuldade": "Médio"
   },
   {
     "id": 40,
     "categoria": "Natureza",
-    "titulo": "Fenômenos naturais"
+    "titulo": "Fenômenos naturais",
+    "dificuldade": "Médio"
   },
   {
     "id": 41,
     "categoria": "Natureza",
-    "titulo": "Coisas encontradas em uma floresta"
+    "titulo": "Coisas encontradas em uma floresta",
+    "dificuldade": "Fácil"
   },
   {
     "id": 42,
     "categoria": "Natureza",
-    "titulo": "Tipos de flores"
+    "titulo": "Tipos de flores",
+    "dificuldade": "Médio"
   },
   {
     "id": 43,
     "categoria": "Natureza",
-    "titulo": "Coisas que podem ser recicladas"
+    "titulo": "Coisas que podem ser recicladas",
+    "dificuldade": "Fácil"
   },
   {
     "id": 44,
     "categoria": "Viagens",
-    "titulo": "Coisas que não podem faltar na mala"
+    "titulo": "Coisas que não podem faltar na mala",
+    "dificuldade": "Fácil"
   },
   {
     "id": 45,
     "categoria": "Viagens",
-    "titulo": "Destinos turísticos brasileiros"
+    "titulo": "Destinos turísticos brasileiros",
+    "dificuldade": "Médio"
   },
   {
     "id": 46,
     "categoria": "Viagens",
-    "titulo": "Coisas que podem dar errado em uma viagem"
+    "titulo": "Coisas que podem dar errado em uma viagem",
+    "dificuldade": "Fácil"
   },
   {
     "id": 47,
     "categoria": "Viagens",
-    "titulo": "Cidades famosas ao redor do mundo"
+    "titulo": "Cidades famosas ao redor do mundo",
+    "dificuldade": "Médio"
   },
   {
     "id": 48,
     "categoria": "Infância",
-    "titulo": "Brincadeiras de criança"
+    "titulo": "Brincadeiras de criança",
+    "dificuldade": "Fácil"
   },
   {
     "id": 49,
     "categoria": "Infância",
-    "titulo": "Desenhos animados que marcaram época"
+    "titulo": "Desenhos animados que marcaram época",
+    "dificuldade": "Fácil"
   },
   {
     "id": 50,
     "categoria": "Infância",
-    "titulo": "Coisas encontradas em uma escola"
+    "titulo": "Coisas encontradas em uma escola",
+    "dificuldade": "Fácil"
   },
   {
     "id": 51,
     "categoria": "Infância",
-    "titulo": "Brinquedos que não precisam de eletricidade"
+    "titulo": "Brinquedos que não precisam de eletricidade",
+    "dificuldade": "Fácil"
   },
   {
     "id": 52,
     "categoria": "Profissões",
-    "titulo": "Profissões que usam uniforme"
+    "titulo": "Profissões que usam uniforme",
+    "dificuldade": "Médio"
   },
   {
     "id": 53,
     "categoria": "Profissões",
-    "titulo": "Profissões que trabalham durante a noite"
+    "titulo": "Profissões que trabalham durante a noite",
+    "dificuldade": "Médio"
   },
   {
     "id": 54,
     "categoria": "Profissões",
-    "titulo": "Profissões relacionadas à arte"
+    "titulo": "Profissões relacionadas à arte",
+    "dificuldade": "Médio"
   },
   {
     "id": 55,
     "categoria": "Profissões",
-    "titulo": "Profissões que trabalham ao ar livre"
+    "titulo": "Profissões que trabalham ao ar livre",
+    "dificuldade": "Médio"
   },
   {
     "id": 56,
     "categoria": "Cultura Pop",
-    "titulo": "Super-heróis que não fazem parte dos Vingadores"
+    "titulo": "Super-heróis que não fazem parte dos Vingadores",
+    "dificuldade": "Médio"
   },
   {
     "id": 57,
     "categoria": "Cultura Pop",
-    "titulo": "Personagens que usam máscara"
+    "titulo": "Personagens que usam máscara",
+    "dificuldade": "Médio"
   },
   {
     "id": 58,
     "categoria": "Cultura Pop",
-    "titulo": "Vilões famosos da ficção"
+    "titulo": "Vilões famosos da ficção",
+    "dificuldade": "Médio"
   },
   {
     "id": 59,
     "categoria": "Cultura Pop",
-    "titulo": "Personagens que possuem poderes mágicos"
+    "titulo": "Personagens que possuem poderes mágicos",
+    "dificuldade": "Médio"
   },
   {
     "id": 60,
     "categoria": "Festa",
-    "titulo": "Coisas que não podem faltar em uma festa"
+    "titulo": "Coisas que não podem faltar em uma festa",
+    "dificuldade": "Fácil"
   },
   {
     "id": 61,
     "categoria": "Festa",
-    "titulo": "Músicas que fazem todo mundo cantar junto"
+    "titulo": "Músicas que fazem todo mundo cantar junto",
+    "dificuldade": "Fácil"
   },
   {
     "id": 62,
     "categoria": "Festa",
-    "titulo": "Motivos para fazer um brinde"
+    "titulo": "Motivos para fazer um brinde",
+    "dificuldade": "Fácil"
   },
   {
     "id": 63,
     "categoria": "Festa",
-    "titulo": "Coisas que alguém faz quando dança mal"
+    "titulo": "Coisas que alguém faz quando dança mal",
+    "dificuldade": "Fácil"
   },
   {
     "id": 64,
     "categoria": "Humor",
-    "titulo": "Coisas que você não deveria dizer em um primeiro encontro"
+    "titulo": "Coisas que você não deveria dizer em um primeiro encontro",
+    "dificuldade": "Fácil"
   },
   {
     "id": 65,
     "categoria": "Humor",
-    "titulo": "Situações em que é difícil segurar o riso"
+    "titulo": "Situações em que é difícil segurar o riso",
+    "dificuldade": "Fácil"
   },
   {
     "id": 66,
     "categoria": "Humor",
-    "titulo": "Coisas estranhas para se levar a uma reunião"
+    "titulo": "Coisas estranhas para se levar a uma reunião",
+    "dificuldade": "Fácil"
   },
   {
     "id": 67,
     "categoria": "Humor",
-    "titulo": "Piores nomes possíveis para um animal de estimação"
+    "titulo": "Piores nomes possíveis para um animal de estimação",
+    "dificuldade": "Fácil"
   },
   {
     "id": 68,
     "categoria": "Palavras",
-    "titulo": "Palavras que rimam com coração"
+    "titulo": "Palavras que rimam com coração",
+    "dificuldade": "Médio"
   },
   {
     "id": 69,
     "categoria": "Palavras",
-    "titulo": "Palavras com quatro letras"
+    "titulo": "Palavras com quatro letras",
+    "dificuldade": "Médio"
   },
   {
     "id": 70,
     "categoria": "Palavras",
-    "titulo": "Palavras que começam e terminam com a mesma letra"
+    "titulo": "Palavras que começam e terminam com a mesma letra",
+    "dificuldade": "Médio"
   },
   {
     "id": 71,
     "categoria": "Palavras",
-    "titulo": "Palavras difíceis de pronunciar rapidamente"
+    "titulo": "Palavras difíceis de pronunciar rapidamente",
+    "dificuldade": "Médio"
   },
   {
     "id": 72,
     "categoria": "Marcas",
-    "titulo": "Marcas de roupas ou calçados"
+    "titulo": "Marcas de roupas ou calçados",
+    "dificuldade": "Médio"
   },
   {
     "id": 73,
     "categoria": "Marcas",
-    "titulo": "Marcas de automóveis"
+    "titulo": "Marcas de automóveis",
+    "dificuldade": "Médio"
   },
   {
     "id": 74,
     "categoria": "Marcas",
-    "titulo": "Marcas encontradas em um supermercado"
+    "titulo": "Marcas encontradas em um supermercado",
+    "dificuldade": "Fácil"
   },
   {
     "id": 75,
     "categoria": "Marcas",
-    "titulo": "Marcas que possuem uma cor no logotipo"
+    "titulo": "Marcas que possuem uma cor no logotipo",
+    "dificuldade": "Médio"
   },
   {
     "id": 76,
     "categoria": "Corpo Humano",
-    "titulo": "Partes do corpo com apenas três letras"
+    "titulo": "Partes do corpo com apenas três letras",
+    "dificuldade": "Médio"
   },
   {
     "id": 77,
     "categoria": "Corpo Humano",
-    "titulo": "Ossos ou órgãos do corpo humano"
+    "titulo": "Ossos ou órgãos do corpo humano",
+    "dificuldade": "Médio"
   },
   {
     "id": 78,
     "categoria": "Corpo Humano",
-    "titulo": "Coisas que fazem o coração bater mais rápido"
+    "titulo": "Coisas que fazem o coração bater mais rápido",
+    "dificuldade": "Fácil"
   },
   {
     "id": 79,
     "categoria": "Corpo Humano",
-    "titulo": "Hábitos considerados saudáveis"
+    "titulo": "Hábitos considerados saudáveis",
+    "dificuldade": "Médio"
   },
   {
     "id": 80,
     "categoria": "Jogos",
-    "titulo": "Jogos de tabuleiro"
+    "titulo": "Jogos de tabuleiro",
+    "dificuldade": "Médio"
   },
   {
     "id": 81,
     "categoria": "Jogos",
-    "titulo": "Personagens de videogame"
+    "titulo": "Personagens de videogame",
+    "dificuldade": "Médio"
   },
   {
     "id": 82,
     "categoria": "Jogos",
-    "titulo": "Jogos que podem ser jogados sem nenhum objeto"
+    "titulo": "Jogos que podem ser jogados sem nenhum objeto",
+    "dificuldade": "Médio"
   },
   {
     "id": 83,
     "categoria": "Jogos",
-    "titulo": "Coisas que fazem alguém perder em um jogo"
+    "titulo": "Coisas que fazem alguém perder em um jogo",
+    "dificuldade": "Fácil"
   },
   {
     "id": 84,
     "categoria": "Casa",
-    "titulo": "Objetos que ficam no banheiro"
+    "titulo": "Objetos que ficam no banheiro",
+    "dificuldade": "Fácil"
   },
   {
     "id": 85,
     "categoria": "Casa",
-    "titulo": "Coisas que podem quebrar facilmente"
+    "titulo": "Coisas que podem quebrar facilmente",
+    "dificuldade": "Fácil"
   },
   {
     "id": 86,
     "categoria": "Casa",
-    "titulo": "Coisas escondidas no fundo de uma gaveta"
+    "titulo": "Coisas escondidas no fundo de uma gaveta",
+    "dificuldade": "Fácil"
   },
   {
     "id": 87,
     "categoria": "Casa",
-    "titulo": "Barulhos que os vizinhos podem fazer"
+    "titulo": "Barulhos que os vizinhos podem fazer",
+    "dificuldade": "Fácil"
   },
   {
     "id": 88,
     "categoria": "Famosos",
-    "titulo": "Celebridades conhecidas por um único nome"
+    "titulo": "Celebridades conhecidas por um único nome",
+    "dificuldade": "Médio"
   },
   {
     "id": 89,
     "categoria": "Famosos",
-    "titulo": "Apresentadores da televisão brasileira"
+    "titulo": "Apresentadores da televisão brasileira",
+    "dificuldade": "Médio"
   },
   {
     "id": 90,
     "categoria": "Famosos",
-    "titulo": "Pessoas famosas que já interpretaram super-heróis"
+    "titulo": "Pessoas famosas que já interpretaram super-heróis",
+    "dificuldade": "Médio"
   },
   {
     "id": 91,
     "categoria": "Futebol",
-    "titulo": "Clubes brasileiros da Série A"
+    "titulo": "Clubes brasileiros da Série A",
+    "dificuldade": "Médio"
   },
   {
     "id": 92,
     "categoria": "Futebol",
-    "titulo": "Seleções que já venceram a Copa do Mundo"
+    "titulo": "Seleções que já venceram a Copa do Mundo",
+    "dificuldade": "Médio"
   },
   {
     "id": 93,
     "categoria": "Futebol",
-    "titulo": "Jogadores brasileiros campeões da Copa do Mundo"
+    "titulo": "Jogadores brasileiros campeões da Copa do Mundo",
+    "dificuldade": "Difícil"
   },
   {
     "id": 94,
     "categoria": "Futebol",
-    "titulo": "Clubes que já venceram a Libertadores"
+    "titulo": "Clubes que já venceram a Libertadores",
+    "dificuldade": "Médio"
   },
   {
     "id": 95,
     "categoria": "Futebol",
-    "titulo": "Clubes que já venceram o Mundial de Clubes"
+    "titulo": "Clubes que já venceram o Mundial de Clubes",
+    "dificuldade": "Médio"
   },
   {
     "id": 96,
     "categoria": "Futebol",
-    "titulo": "Estádios de futebol do Brasil"
+    "titulo": "Estádios de futebol do Brasil",
+    "dificuldade": "Médio"
   },
   {
     "id": 97,
     "categoria": "Futebol",
-    "titulo": "Jogadores que ganharam a Bola de Ouro"
+    "titulo": "Jogadores que ganharam a Bola de Ouro",
+    "dificuldade": "Médio"
   },
   {
     "id": 98,
     "categoria": "Futebol",
-    "titulo": "Clubes da Premier League"
+    "titulo": "Clubes da Premier League",
+    "dificuldade": "Médio"
   },
   {
     "id": 99,
     "categoria": "Futebol",
-    "titulo": "Clubes da La Liga"
+    "titulo": "Clubes da La Liga",
+    "dificuldade": "Médio"
   },
   {
     "id": 100,
     "categoria": "Futebol",
-    "titulo": "Clubes da Série B do Campeonato Brasileiro"
+    "titulo": "Clubes da Série B do Campeonato Brasileiro",
+    "dificuldade": "Difícil"
   },
   {
     "id": 101,
     "categoria": "Futebol",
-    "titulo": "Maiores artilheiros da Seleção Brasileira"
+    "titulo": "Maiores artilheiros da Seleção Brasileira",
+    "dificuldade": "Difícil"
   },
   {
     "id": 102,
     "categoria": "Futebol",
-    "titulo": "Jogadores que atuaram no Barcelona"
+    "titulo": "Jogadores que atuaram no Barcelona",
+    "dificuldade": "Médio"
   },
   {
     "id": 103,
     "categoria": "Futebol",
-    "titulo": "Jogadores que atuaram no Real Madrid"
+    "titulo": "Jogadores que atuaram no Real Madrid",
+    "dificuldade": "Médio"
   },
   {
     "id": 104,
     "categoria": "Futebol",
-    "titulo": "Clubes brasileiros campeões da Copa do Brasil"
+    "titulo": "Clubes brasileiros campeões da Copa do Brasil",
+    "dificuldade": "Difícil"
   },
   {
     "id": 105,
     "categoria": "Futebol",
-    "titulo": "Clubes brasileiros campeões do Brasileirão"
+    "titulo": "Clubes brasileiros campeões do Brasileirão",
+    "dificuldade": "Difícil"
   },
   {
     "id": 106,
     "categoria": "Futebol",
-    "titulo": "Goleiros famosos do futebol"
+    "titulo": "Goleiros famosos do futebol",
+    "dificuldade": "Médio"
   },
   {
     "id": 107,
     "categoria": "Futebol",
-    "titulo": "Atacantes brasileiros famosos"
+    "titulo": "Atacantes brasileiros famosos",
+    "dificuldade": "Médio"
   },
   {
     "id": 108,
     "categoria": "Futebol",
-    "titulo": "Zagueiros brasileiros famosos"
+    "titulo": "Zagueiros brasileiros famosos",
+    "dificuldade": "Médio"
   },
   {
     "id": 109,
     "categoria": "Futebol",
-    "titulo": "Meio-campistas brasileiros famosos"
+    "titulo": "Meio-campistas brasileiros famosos",
+    "dificuldade": "Médio"
   },
   {
     "id": 110,
     "categoria": "Futebol",
-    "titulo": "Técnicos campeões da Copa do Mundo"
+    "titulo": "Técnicos campeões da Copa do Mundo",
+    "dificuldade": "Difícil"
   },
   {
     "id": 111,
     "categoria": "Futebol",
-    "titulo": "Países que já sediaram a Copa do Mundo"
+    "titulo": "Países que já sediaram a Copa do Mundo",
+    "dificuldade": "Difícil"
   },
   {
     "id": 112,
     "categoria": "Futebol",
-    "titulo": "Clubes italianos tradicionais"
+    "titulo": "Clubes italianos tradicionais",
+    "dificuldade": "Médio"
   },
   {
     "id": 113,
     "categoria": "Futebol",
-    "titulo": "Clubes ingleses tradicionais"
+    "titulo": "Clubes ingleses tradicionais",
+    "dificuldade": "Médio"
   },
   {
     "id": 114,
     "categoria": "Futebol",
-    "titulo": "Clubes espanhóis tradicionais"
+    "titulo": "Clubes espanhóis tradicionais",
+    "dificuldade": "Médio"
   },
   {
     "id": 115,
     "categoria": "Futebol",
-    "titulo": "Clubes alemães tradicionais"
+    "titulo": "Clubes alemães tradicionais",
+    "dificuldade": "Médio"
   },
   {
     "id": 116,
     "categoria": "Futebol",
-    "titulo": "Jogadores que já defenderam a Seleção Brasileira"
+    "titulo": "Jogadores que já defenderam a Seleção Brasileira",
+    "dificuldade": "Médio"
   },
   {
     "id": 117,
     "categoria": "Futebol",
-    "titulo": "Apelidos de clubes brasileiros"
+    "titulo": "Apelidos de clubes brasileiros",
+    "dificuldade": "Médio"
   },
   {
     "id": 118,
     "categoria": "Futebol",
-    "titulo": "Mascotes de clubes brasileiros"
+    "titulo": "Mascotes de clubes brasileiros",
+    "dificuldade": "Médio"
   },
   {
     "id": 119,
     "categoria": "Futebol",
-    "titulo": "Capitães campeões da Copa do Mundo"
+    "titulo": "Capitães campeões da Copa do Mundo",
+    "dificuldade": "Difícil"
   },
   {
     "id": 120,
     "categoria": "Futebol",
-    "titulo": "Jogadores brasileiros que atuaram na Premier League"
+    "titulo": "Jogadores brasileiros que atuaram na Premier League",
+    "dificuldade": "Médio"
   },
   {
     "id": 121,
     "categoria": "Futebol",
-    "titulo": "Jogadores brasileiros que atuaram na Serie A Italiana"
+    "titulo": "Jogadores brasileiros que atuaram na Serie A Italiana",
+    "dificuldade": "Médio"
   },
   {
     "id": 122,
     "categoria": "Futebol",
-    "titulo": "Jogadores brasileiros que atuaram na Bundesliga"
+    "titulo": "Jogadores brasileiros que atuaram na Bundesliga",
+    "dificuldade": "Médio"
   },
   {
     "id": 123,
     "categoria": "Futebol",
-    "titulo": "Clubes argentinos tradicionais"
+    "titulo": "Clubes argentinos tradicionais",
+    "dificuldade": "Médio"
   },
   {
     "id": 124,
     "categoria": "Futebol",
-    "titulo": "Jogadores que já foram eleitos melhor do mundo pela FIFA"
+    "titulo": "Jogadores que já foram eleitos melhor do mundo pela FIFA",
+    "dificuldade": "Médio"
   },
   {
     "id": 125,
     "categoria": "Futebol",
-    "titulo": "Árbitros brasileiros famosos"
+    "titulo": "Árbitros brasileiros famosos",
+    "dificuldade": "Médio"
   },
   {
     "id": 126,
     "categoria": "Futebol",
-    "titulo": "Estádios que já receberam finais de Copa do Mundo"
+    "titulo": "Estádios que já receberam finais de Copa do Mundo",
+    "dificuldade": "Médio"
   },
   {
     "id": 127,
     "categoria": "Futebol",
-    "titulo": "Camisas 10 históricos do futebol"
+    "titulo": "Camisas 10 históricos do futebol",
+    "dificuldade": "Médio"
   },
   {
     "id": 128,
     "categoria": "Futebol",
-    "titulo": "Jogadores brasileiros com mais de 100 jogos pela Seleção"
+    "titulo": "Jogadores brasileiros com mais de 100 jogos pela Seleção",
+    "dificuldade": "Médio"
   },
   {
     "id": 129,
     "categoria": "Futebol",
-    "titulo": "Clássicos do futebol brasileiro"
+    "titulo": "Clássicos do futebol brasileiro",
+    "dificuldade": "Médio"
   },
   {
     "id": 130,
     "categoria": "Futebol",
-    "titulo": "Países classificados para a Copa do Mundo de 2026"
+    "titulo": "Países classificados para a Copa do Mundo de 2026",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 131,
+    "categoria": "Geografia",
+    "titulo": "Países da África",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 132,
+    "categoria": "Geografia",
+    "titulo": "Países da Ásia",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 133,
+    "categoria": "Geografia",
+    "titulo": "Países da Oceania",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 134,
+    "categoria": "Geografia",
+    "titulo": "Países da América Central",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 135,
+    "categoria": "Geografia",
+    "titulo": "Países da América do Norte",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 136,
+    "categoria": "Geografia",
+    "titulo": "Capitais da Europa",
+    "dificuldade": "Difícil"
+  },
+  {
+    "id": 137,
+    "categoria": "Geografia",
+    "titulo": "Capitais da Ásia",
+    "dificuldade": "Difícil"
+  },
+  {
+    "id": 138,
+    "categoria": "Geografia",
+    "titulo": "Capitais da África",
+    "dificuldade": "Difícil"
+  },
+  {
+    "id": 139,
+    "categoria": "Geografia",
+    "titulo": "Estados brasileiros",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 140,
+    "categoria": "Geografia",
+    "titulo": "Capitais brasileiras",
+    "dificuldade": "Difícil"
+  },
+  {
+    "id": 141,
+    "categoria": "Geografia",
+    "titulo": "Rios famosos",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 142,
+    "categoria": "Geografia",
+    "titulo": "Montanhas famosas",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 143,
+    "categoria": "Geografia",
+    "titulo": "Desertos do mundo",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 144,
+    "categoria": "Geografia",
+    "titulo": "Ilhas famosas",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 145,
+    "categoria": "Geografia",
+    "titulo": "Países sem litoral",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 146,
+    "categoria": "Geografia",
+    "titulo": "Países que falam português",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 147,
+    "categoria": "Geografia",
+    "titulo": "Países que falam espanhol",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 148,
+    "categoria": "Geografia",
+    "titulo": "Países que falam inglês",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 149,
+    "categoria": "Geografia",
+    "titulo": "Pontos turísticos brasileiros",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 150,
+    "categoria": "Geografia",
+    "titulo": "Pontos turísticos do mundo",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 151,
+    "categoria": "Animais",
+    "titulo": "Mamíferos",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 152,
+    "categoria": "Animais",
+    "titulo": "Répteis",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 153,
+    "categoria": "Animais",
+    "titulo": "Anfíbios",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 154,
+    "categoria": "Animais",
+    "titulo": "Insetos",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 155,
+    "categoria": "Animais",
+    "titulo": "Animais da fazenda",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 156,
+    "categoria": "Animais",
+    "titulo": "Animais domésticos",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 157,
+    "categoria": "Animais",
+    "titulo": "Animais da Amazônia",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 158,
+    "categoria": "Animais",
+    "titulo": "Animais do Pantanal",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 159,
+    "categoria": "Animais",
+    "titulo": "Animais africanos",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 160,
+    "categoria": "Animais",
+    "titulo": "Animais venenosos",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 161,
+    "categoria": "Animais",
+    "titulo": "Animais que voam",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 162,
+    "categoria": "Animais",
+    "titulo": "Animais que nadam",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 163,
+    "categoria": "Animais",
+    "titulo": "Animais carnívoros",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 164,
+    "categoria": "Animais",
+    "titulo": "Animais herbívoros",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 165,
+    "categoria": "Animais",
+    "titulo": "Felinos",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 166,
+    "categoria": "Animais",
+    "titulo": "Canídeos",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 167,
+    "categoria": "Animais",
+    "titulo": "Primatas",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 168,
+    "categoria": "Animais",
+    "titulo": "Peixes de água doce",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 169,
+    "categoria": "Animais",
+    "titulo": "Dinossauros",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 170,
+    "categoria": "Animais",
+    "titulo": "Animais extintos",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 171,
+    "categoria": "Filmes",
+    "titulo": "Filmes de ação",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 172,
+    "categoria": "Filmes",
+    "titulo": "Filmes de terror",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 173,
+    "categoria": "Filmes",
+    "titulo": "Filmes de comédia",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 174,
+    "categoria": "Filmes",
+    "titulo": "Filmes de romance",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 175,
+    "categoria": "Filmes",
+    "titulo": "Filmes brasileiros",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 176,
+    "categoria": "Filmes",
+    "titulo": "Filmes vencedores do Oscar",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 177,
+    "categoria": "Filmes",
+    "titulo": "Filmes de ficção científica",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 178,
+    "categoria": "Filmes",
+    "titulo": "Filmes da Marvel",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 179,
+    "categoria": "Filmes",
+    "titulo": "Filmes da DC",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 180,
+    "categoria": "Filmes",
+    "titulo": "Filmes baseados em livros",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 181,
+    "categoria": "Filmes",
+    "titulo": "Filmes com viagem no tempo",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 182,
+    "categoria": "Filmes",
+    "titulo": "Musicais famosos",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 183,
+    "categoria": "Filmes",
+    "titulo": "Filmes dos anos 90",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 184,
+    "categoria": "Filmes",
+    "titulo": "Filmes dos anos 2000",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 185,
+    "categoria": "Filmes",
+    "titulo": "Filmes de aventura",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 186,
+    "categoria": "Filmes",
+    "titulo": "Filmes policiais",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 187,
+    "categoria": "Filmes",
+    "titulo": "Filmes de suspense",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 188,
+    "categoria": "Filmes",
+    "titulo": "Filmes de zumbi",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 189,
+    "categoria": "Filmes",
+    "titulo": "Franquias de filmes famosas",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 190,
+    "categoria": "Filmes",
+    "titulo": "Filmes baseados em fatos reais",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 191,
+    "categoria": "Comidas",
+    "titulo": "Massas",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 192,
+    "categoria": "Comidas",
+    "titulo": "Comidas italianas",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 193,
+    "categoria": "Comidas",
+    "titulo": "Comidas japonesas",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 194,
+    "categoria": "Comidas",
+    "titulo": "Comidas mexicanas",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 195,
+    "categoria": "Comidas",
+    "titulo": "Comidas chinesas",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 196,
+    "categoria": "Comidas",
+    "titulo": "Comidas árabes",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 197,
+    "categoria": "Comidas",
+    "titulo": "Sobremesas",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 198,
+    "categoria": "Comidas",
+    "titulo": "Bolos famosos",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 199,
+    "categoria": "Comidas",
+    "titulo": "Sorvetes",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 200,
+    "categoria": "Comidas",
+    "titulo": "Bebidas",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 201,
+    "categoria": "Comidas",
+    "titulo": "Temperos",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 202,
+    "categoria": "Comidas",
+    "titulo": "Legumes",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 203,
+    "categoria": "Comidas",
+    "titulo": "Verduras",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 204,
+    "categoria": "Comidas",
+    "titulo": "Frutas cítricas",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 205,
+    "categoria": "Comidas",
+    "titulo": "Frutas vermelhas",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 206,
+    "categoria": "Comidas",
+    "titulo": "Comidas de festa junina",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 207,
+    "categoria": "Comidas",
+    "titulo": "Lanches famosos",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 208,
+    "categoria": "Comidas",
+    "titulo": "Doces brasileiros",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 209,
+    "categoria": "Comidas",
+    "titulo": "Comidas mineiras",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 210,
+    "categoria": "Comidas",
+    "titulo": "Tipos de queijo",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 211,
+    "categoria": "Tecnologia",
+    "titulo": "Linguagens de programação",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 212,
+    "categoria": "Tecnologia",
+    "titulo": "Sistemas operacionais",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 213,
+    "categoria": "Tecnologia",
+    "titulo": "Redes sociais",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 214,
+    "categoria": "Tecnologia",
+    "titulo": "Sites famosos",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 215,
+    "categoria": "Tecnologia",
+    "titulo": "Serviços de streaming",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 216,
+    "categoria": "Tecnologia",
+    "titulo": "Marcas de celulares",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 217,
+    "categoria": "Tecnologia",
+    "titulo": "Marcas de notebooks",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 218,
+    "categoria": "Tecnologia",
+    "titulo": "Peças de computador",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 219,
+    "categoria": "Tecnologia",
+    "titulo": "Periféricos",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 220,
+    "categoria": "Tecnologia",
+    "titulo": "Navegadores de internet",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 221,
+    "categoria": "Tecnologia",
+    "titulo": "Serviços em nuvem",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 222,
+    "categoria": "Tecnologia",
+    "titulo": "Ferramentas de IA",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 223,
+    "categoria": "Tecnologia",
+    "titulo": "Profissões de TI",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 224,
+    "categoria": "Tecnologia",
+    "titulo": "Protocolos de internet",
+    "dificuldade": "Difícil"
+  },
+  {
+    "id": 225,
+    "categoria": "Tecnologia",
+    "titulo": "Bancos de dados",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 226,
+    "categoria": "Tecnologia",
+    "titulo": "Consoles de videogame",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 227,
+    "categoria": "Tecnologia",
+    "titulo": "Placas de vídeo",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 228,
+    "categoria": "Tecnologia",
+    "titulo": "Processadores",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 229,
+    "categoria": "Tecnologia",
+    "titulo": "Ferramentas de desenvolvimento",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 230,
+    "categoria": "Tecnologia",
+    "titulo": "Distribuições Linux",
+    "dificuldade": "Difícil"
+  },
+  {
+    "id": 231,
+    "categoria": "Cotidiano",
+    "titulo": "Coisas para fazer antes de viajar",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 232,
+    "categoria": "Cotidiano",
+    "titulo": "Objetos da cozinha",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 233,
+    "categoria": "Cotidiano",
+    "titulo": "Objetos do quarto",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 234,
+    "categoria": "Cotidiano",
+    "titulo": "Objetos da sala",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 235,
+    "categoria": "Cotidiano",
+    "titulo": "Objetos do escritório",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 236,
+    "categoria": "Cotidiano",
+    "titulo": "Itens de supermercado",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 237,
+    "categoria": "Cotidiano",
+    "titulo": "Itens de higiene pessoal",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 238,
+    "categoria": "Cotidiano",
+    "titulo": "Produtos de limpeza",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 239,
+    "categoria": "Cotidiano",
+    "titulo": "Coisas para levar à praia",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 240,
+    "categoria": "Cotidiano",
+    "titulo": "Itens para acampar",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 241,
+    "categoria": "Cotidiano",
+    "titulo": "Materiais escolares",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 242,
+    "categoria": "Cotidiano",
+    "titulo": "Ferramentas",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 243,
+    "categoria": "Cotidiano",
+    "titulo": "Presentes de aniversário",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 244,
+    "categoria": "Cotidiano",
+    "titulo": "Documentos pessoais",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 245,
+    "categoria": "Cotidiano",
+    "titulo": "Itens da mochila",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 246,
+    "categoria": "Cotidiano",
+    "titulo": "Objetos esquecidos no carro",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 247,
+    "categoria": "Cotidiano",
+    "titulo": "Objetos encontrados no bolso",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 248,
+    "categoria": "Cotidiano",
+    "titulo": "Coisas para um churrasco",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 249,
+    "categoria": "Cotidiano",
+    "titulo": "Objetos de jardim",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 250,
+    "categoria": "Cotidiano",
+    "titulo": "Objetos de decoração",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 251,
+    "categoria": "História",
+    "titulo": "Presidentes do Brasil",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 252,
+    "categoria": "História",
+    "titulo": "Presidentes dos EUA",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 253,
+    "categoria": "História",
+    "titulo": "Imperadores romanos",
+    "dificuldade": "Difícil"
+  },
+  {
+    "id": 254,
+    "categoria": "História",
+    "titulo": "Reis famosos",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 255,
+    "categoria": "História",
+    "titulo": "Rainhas famosas",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 256,
+    "categoria": "História",
+    "titulo": "Guerras famosas",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 257,
+    "categoria": "História",
+    "titulo": "Revoluções históricas",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 258,
+    "categoria": "História",
+    "titulo": "Civilizações antigas",
+    "dificuldade": "Difícil"
+  },
+  {
+    "id": 259,
+    "categoria": "História",
+    "titulo": "Impérios famosos",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 260,
+    "categoria": "História",
+    "titulo": "Filósofos gregos",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 261,
+    "categoria": "História",
+    "titulo": "Grandes navegadores",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 262,
+    "categoria": "História",
+    "titulo": "Piratas famosos",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 263,
+    "categoria": "História",
+    "titulo": "Conquistadores famosos",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 264,
+    "categoria": "História",
+    "titulo": "Monumentos históricos",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 265,
+    "categoria": "História",
+    "titulo": "Eventos da Segunda Guerra Mundial",
+    "dificuldade": "Difícil"
+  },
+  {
+    "id": 266,
+    "categoria": "História",
+    "titulo": "Eventos da Primeira Guerra Mundial",
+    "dificuldade": "Difícil"
+  },
+  {
+    "id": 267,
+    "categoria": "História",
+    "titulo": "Datas históricas do Brasil",
+    "dificuldade": "Difícil"
+  },
+  {
+    "id": 268,
+    "categoria": "História",
+    "titulo": "Invenções históricas",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 269,
+    "categoria": "História",
+    "titulo": "Exploradores famosos",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 270,
+    "categoria": "História",
+    "titulo": "Líderes militares famosos",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 271,
+    "categoria": "Séries",
+    "titulo": "Séries da Netflix",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 272,
+    "categoria": "Séries",
+    "titulo": "Séries da HBO",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 273,
+    "categoria": "Séries",
+    "titulo": "Séries da Prime Video",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 274,
+    "categoria": "Séries",
+    "titulo": "Séries policiais",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 275,
+    "categoria": "Séries",
+    "titulo": "Séries médicas",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 276,
+    "categoria": "Séries",
+    "titulo": "Séries de comédia",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 277,
+    "categoria": "Séries",
+    "titulo": "Séries de fantasia",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 278,
+    "categoria": "Séries",
+    "titulo": "Séries de ficção científica",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 279,
+    "categoria": "Séries",
+    "titulo": "Séries adolescentes",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 280,
+    "categoria": "Séries",
+    "titulo": "Séries brasileiras",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 281,
+    "categoria": "Séries",
+    "titulo": "Personagens de Friends",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 282,
+    "categoria": "Séries",
+    "titulo": "Personagens de The Office",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 283,
+    "categoria": "Séries",
+    "titulo": "Personagens de Stranger Things",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 284,
+    "categoria": "Séries",
+    "titulo": "Personagens de Breaking Bad",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 285,
+    "categoria": "Séries",
+    "titulo": "Personagens de Game of Thrones",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 286,
+    "categoria": "Séries",
+    "titulo": "Minisséries famosas",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 287,
+    "categoria": "Séries",
+    "titulo": "Séries de investigação",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 288,
+    "categoria": "Séries",
+    "titulo": "Séries de super-heróis",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 289,
+    "categoria": "Séries",
+    "titulo": "Séries premiadas",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 290,
+    "categoria": "Séries",
+    "titulo": "Séries com mais de 10 temporadas",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 291,
+    "categoria": "Natureza",
+    "titulo": "Árvores",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 292,
+    "categoria": "Natureza",
+    "titulo": "Tipos de flores",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 293,
+    "categoria": "Natureza",
+    "titulo": "Frutas silvestres",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 294,
+    "categoria": "Natureza",
+    "titulo": "Fenômenos naturais",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 295,
+    "categoria": "Natureza",
+    "titulo": "Tipos de nuvens",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 296,
+    "categoria": "Natureza",
+    "titulo": "Minerais",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 297,
+    "categoria": "Natureza",
+    "titulo": "Pedras preciosas",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 298,
+    "categoria": "Natureza",
+    "titulo": "Tipos de solo",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 299,
+    "categoria": "Natureza",
+    "titulo": "Biomas brasileiros",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 300,
+    "categoria": "Natureza",
+    "titulo": "Biomas do mundo",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 301,
+    "categoria": "Natureza",
+    "titulo": "Parques nacionais",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 302,
+    "categoria": "Natureza",
+    "titulo": "Cachoeiras famosas",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 303,
+    "categoria": "Natureza",
+    "titulo": "Vulcões famosos",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 304,
+    "categoria": "Natureza",
+    "titulo": "Lagos famosos",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 305,
+    "categoria": "Natureza",
+    "titulo": "Florestas famosas",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 306,
+    "categoria": "Natureza",
+    "titulo": "Tipos de clima",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 307,
+    "categoria": "Natureza",
+    "titulo": "Fenômenos meteorológicos",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 308,
+    "categoria": "Natureza",
+    "titulo": "Constelações",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 309,
+    "categoria": "Natureza",
+    "titulo": "Planetas do Sistema Solar",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 310,
+    "categoria": "Natureza",
+    "titulo": "Satélites naturais",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 311,
+    "categoria": "Viagens",
+    "titulo": "Companhias aéreas",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 312,
+    "categoria": "Viagens",
+    "titulo": "Capitais turísticas",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 313,
+    "categoria": "Viagens",
+    "titulo": "Praias brasileiras",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 314,
+    "categoria": "Viagens",
+    "titulo": "Praias internacionais",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 315,
+    "categoria": "Viagens",
+    "titulo": "Parques de diversão",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 316,
+    "categoria": "Viagens",
+    "titulo": "Companhias de cruzeiro",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 317,
+    "categoria": "Viagens",
+    "titulo": "Pontos turísticos da Europa",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 318,
+    "categoria": "Viagens",
+    "titulo": "Pontos turísticos da Ásia",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 319,
+    "categoria": "Viagens",
+    "titulo": "Pontos turísticos da América",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 320,
+    "categoria": "Viagens",
+    "titulo": "Países baratos para viajar",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 321,
+    "categoria": "Viagens",
+    "titulo": "Países caros para viajar",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 322,
+    "categoria": "Viagens",
+    "titulo": "Hotéis famosos",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 323,
+    "categoria": "Viagens",
+    "titulo": "Companhias ferroviárias",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 324,
+    "categoria": "Viagens",
+    "titulo": "Aeroportos famosos",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 325,
+    "categoria": "Viagens",
+    "titulo": "Cidades litorâneas brasileiras",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 326,
+    "categoria": "Viagens",
+    "titulo": "Destinos para lua de mel",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 327,
+    "categoria": "Viagens",
+    "titulo": "Destinos de inverno",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 328,
+    "categoria": "Viagens",
+    "titulo": "Destinos de verão",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 329,
+    "categoria": "Viagens",
+    "titulo": "Capitais europeias",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 330,
+    "categoria": "Viagens",
+    "titulo": "Capitais asiáticas",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 331,
+    "categoria": "Jogos",
+    "titulo": "Jogos lançados pela Nintendo",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 332,
+    "categoria": "Jogos",
+    "titulo": "Jogos lançados pela Sony",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 333,
+    "categoria": "Jogos",
+    "titulo": "Jogos lançados pela Xbox",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 334,
+    "categoria": "Jogos",
+    "titulo": "Jogos de tiro em primeira pessoa",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 335,
+    "categoria": "Jogos",
+    "titulo": "Jogos de sobrevivência",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 336,
+    "categoria": "Jogos",
+    "titulo": "Jogos de corrida",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 337,
+    "categoria": "Jogos",
+    "titulo": "Jogos de mundo aberto",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 338,
+    "categoria": "Jogos",
+    "titulo": "Jogos de terror",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 339,
+    "categoria": "Jogos",
+    "titulo": "Jogos Indie famosos",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 340,
+    "categoria": "Jogos",
+    "titulo": "Jogos de estratégia",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 341,
+    "categoria": "Jogos",
+    "titulo": "Jogos da franquia Mario",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 342,
+    "categoria": "Jogos",
+    "titulo": "Jogos da franquia Zelda",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 343,
+    "categoria": "Jogos",
+    "titulo": "Jogos da franquia Pokémon",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 344,
+    "categoria": "Jogos",
+    "titulo": "Jogos da franquia GTA",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 345,
+    "categoria": "Jogos",
+    "titulo": "Jogos da franquia Call of Duty",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 346,
+    "categoria": "Jogos",
+    "titulo": "Jogos competitivos",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 347,
+    "categoria": "Jogos",
+    "titulo": "Jogos cooperativos",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 348,
+    "categoria": "Jogos",
+    "titulo": "Jogos exclusivos do PlayStation",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 349,
+    "categoria": "Jogos",
+    "titulo": "Jogos exclusivos do Xbox",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 350,
+    "categoria": "Jogos",
+    "titulo": "Jogos exclusivos da Nintendo",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 351,
+    "categoria": "Games Online",
+    "titulo": "Mapas do Counter-Strike",
+    "dificuldade": "Difícil"
+  },
+  {
+    "id": 352,
+    "categoria": "Games Online",
+    "titulo": "Armas do Counter-Strike",
+    "dificuldade": "Difícil"
+  },
+  {
+    "id": 353,
+    "categoria": "Games Online",
+    "titulo": "Patentes do Counter-Strike",
+    "dificuldade": "Difícil"
+  },
+  {
+    "id": 354,
+    "categoria": "Games Online",
+    "titulo": "Agentes do Valorant",
+    "dificuldade": "Difícil"
+  },
+  {
+    "id": 355,
+    "categoria": "Games Online",
+    "titulo": "Mapas do Valorant",
+    "dificuldade": "Difícil"
+  },
+  {
+    "id": 356,
+    "categoria": "Games Online",
+    "titulo": "Armas do Valorant",
+    "dificuldade": "Difícil"
+  },
+  {
+    "id": 357,
+    "categoria": "Games Online",
+    "titulo": "Campeões do League of Legends",
+    "dificuldade": "Difícil"
+  },
+  {
+    "id": 358,
+    "categoria": "Games Online",
+    "titulo": "Itens do League of Legends",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 359,
+    "categoria": "Games Online",
+    "titulo": "Mapas famosos dos videogames",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 360,
+    "categoria": "Games Online",
+    "titulo": "Chefes famosos dos videogames",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 361,
+    "categoria": "Games Online",
+    "titulo": "Personagens jogáveis do Overwatch",
+    "dificuldade": "Difícil"
+  },
+  {
+    "id": 362,
+    "categoria": "Games Online",
+    "titulo": "Classes de RPG",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 363,
+    "categoria": "Games Online",
+    "titulo": "Jogos Battle Royale",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 364,
+    "categoria": "Games Online",
+    "titulo": "Monstros do Minecraft",
+    "dificuldade": "Difícil"
+  },
+  {
+    "id": 365,
+    "categoria": "Games Online",
+    "titulo": "Biomas do Minecraft",
+    "dificuldade": "Difícil"
+  },
+  {
+    "id": 366,
+    "categoria": "Games Online",
+    "titulo": "Blocos do Minecraft",
+    "dificuldade": "Difícil"
+  },
+  {
+    "id": 367,
+    "categoria": "Games Online",
+    "titulo": "Pokémons da primeira geração",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 368,
+    "categoria": "Games Online",
+    "titulo": "Tipos de Pokémon",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 369,
+    "categoria": "Games Online",
+    "titulo": "Lendários de Pokémon",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 370,
+    "categoria": "Games Online",
+    "titulo": "Ginásios Pokémon",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 371,
+    "categoria": "Animes",
+    "titulo": "Animes famosos",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 372,
+    "categoria": "Animes",
+    "titulo": "Personagens de Naruto",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 373,
+    "categoria": "Animes",
+    "titulo": "Personagens de Dragon Ball",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 374,
+    "categoria": "Animes",
+    "titulo": "Personagens de One Piece",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 375,
+    "categoria": "Animes",
+    "titulo": "Personagens de Attack on Titan",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 376,
+    "categoria": "Animes",
+    "titulo": "Personagens de Demon Slayer",
+    "dificuldade": "Difícil"
+  },
+  {
+    "id": 377,
+    "categoria": "Animes",
+    "titulo": "Personagens de Jujutsu Kaisen",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 378,
+    "categoria": "Animes",
+    "titulo": "Personagens de Bleach",
+    "dificuldade": "Difícil"
+  },
+  {
+    "id": 379,
+    "categoria": "Animes",
+    "titulo": "Personagens de Death Note",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 380,
+    "categoria": "Animes",
+    "titulo": "Vilões de anime",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 381,
+    "categoria": "Animes",
+    "titulo": "Espadachins de anime",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 382,
+    "categoria": "Animes",
+    "titulo": "Transformações de Dragon Ball",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 383,
+    "categoria": "Animes",
+    "titulo": "Akatsuki",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 384,
+    "categoria": "Animes",
+    "titulo": "Hokages",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 385,
+    "categoria": "Animes",
+    "titulo": "Piratas de One Piece",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 386,
+    "categoria": "Animes",
+    "titulo": "Capitães de Bleach",
+    "dificuldade": "Difícil"
+  },
+  {
+    "id": 387,
+    "categoria": "Animes",
+    "titulo": "Titãs de Attack on Titan",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 388,
+    "categoria": "Animes",
+    "titulo": "Respirações de Demon Slayer",
+    "dificuldade": "Difícil"
+  },
+  {
+    "id": 389,
+    "categoria": "Animes",
+    "titulo": "Pokémons iniciais",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 390,
+    "categoria": "Animes",
+    "titulo": "Treinadores Pokémon",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 391,
+    "categoria": "Cultura Pop",
+    "titulo": "Heróis da Marvel",
+    "dificuldade": "Difícil"
+  },
+  {
+    "id": 392,
+    "categoria": "Cultura Pop",
+    "titulo": "Vilões da Marvel",
+    "dificuldade": "Difícil"
+  },
+  {
+    "id": 393,
+    "categoria": "Cultura Pop",
+    "titulo": "Heróis da DC",
+    "dificuldade": "Difícil"
+  },
+  {
+    "id": 394,
+    "categoria": "Cultura Pop",
+    "titulo": "Vilões da DC",
+    "dificuldade": "Difícil"
+  },
+  {
+    "id": 395,
+    "categoria": "Cultura Pop",
+    "titulo": "Integrantes dos Vingadores",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 396,
+    "categoria": "Cultura Pop",
+    "titulo": "Integrantes da Liga da Justiça",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 397,
+    "categoria": "Cultura Pop",
+    "titulo": "Personagens da Disney",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 398,
+    "categoria": "Cultura Pop",
+    "titulo": "Princesas da Disney",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 399,
+    "categoria": "Cultura Pop",
+    "titulo": "Vilões da Disney",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 400,
+    "categoria": "Cultura Pop",
+    "titulo": "Personagens da Pixar",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 401,
+    "categoria": "Cultura Pop",
+    "titulo": "Personagens de Harry Potter",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 402,
+    "categoria": "Cultura Pop",
+    "titulo": "Casas de Hogwarts",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 403,
+    "categoria": "Cultura Pop",
+    "titulo": "Feitiços de Harry Potter",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 404,
+    "categoria": "Cultura Pop",
+    "titulo": "Personagens de Star Wars",
+    "dificuldade": "Difícil"
+  },
+  {
+    "id": 405,
+    "categoria": "Cultura Pop",
+    "titulo": "Planetas de Star Wars",
+    "dificuldade": "Difícil"
+  },
+  {
+    "id": 406,
+    "categoria": "Cultura Pop",
+    "titulo": "Personagens de O Senhor dos Anéis",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 407,
+    "categoria": "Cultura Pop",
+    "titulo": "Raças de O Senhor dos Anéis",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 408,
+    "categoria": "Cultura Pop",
+    "titulo": "Personagens de Percy Jackson",
+    "dificuldade": "Difícil"
+  },
+  {
+    "id": 409,
+    "categoria": "Cultura Pop",
+    "titulo": "Deuses da mitologia grega",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 410,
+    "categoria": "Cultura Pop",
+    "titulo": "Criaturas mitológicas",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 411,
+    "categoria": "Ciência",
+    "titulo": "Elementos químicos",
+    "dificuldade": "Difícil"
+  },
+  {
+    "id": 412,
+    "categoria": "Ciência",
+    "titulo": "Planetas",
+    "dificuldade": "Difícil"
+  },
+  {
+    "id": 413,
+    "categoria": "Ciência",
+    "titulo": "Luas do Sistema Solar",
+    "dificuldade": "Difícil"
+  },
+  {
+    "id": 414,
+    "categoria": "Ciência",
+    "titulo": "Constelações",
+    "dificuldade": "Difícil"
+  },
+  {
+    "id": 415,
+    "categoria": "Ciência",
+    "titulo": "Tipos de galáxias",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 416,
+    "categoria": "Ciência",
+    "titulo": "Cientistas famosos",
+    "dificuldade": "Difícil"
+  },
+  {
+    "id": 417,
+    "categoria": "Ciência",
+    "titulo": "Inventores famosos",
+    "dificuldade": "Difícil"
+  },
+  {
+    "id": 418,
+    "categoria": "Ciência",
+    "titulo": "Doenças causadas por vírus",
+    "dificuldade": "Difícil"
+  },
+  {
+    "id": 419,
+    "categoria": "Ciência",
+    "titulo": "Doenças causadas por bactérias",
+    "dificuldade": "Difícil"
+  },
+  {
+    "id": 420,
+    "categoria": "Ciência",
+    "titulo": "Órgãos do corpo humano",
+    "dificuldade": "Difícil"
+  },
+  {
+    "id": 421,
+    "categoria": "Ciência",
+    "titulo": "Ossos do corpo humano",
+    "dificuldade": "Difícil"
+  },
+  {
+    "id": 422,
+    "categoria": "Ciência",
+    "titulo": "Tipos de energia",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 423,
+    "categoria": "Ciência",
+    "titulo": "Instrumentos de laboratório",
+    "dificuldade": "Difícil"
+  },
+  {
+    "id": 424,
+    "categoria": "Ciência",
+    "titulo": "Fenômenos físicos",
+    "dificuldade": "Difícil"
+  },
+  {
+    "id": 425,
+    "categoria": "Ciência",
+    "titulo": "Fenômenos químicos",
+    "dificuldade": "Difícil"
+  },
+  {
+    "id": 426,
+    "categoria": "Ciência",
+    "titulo": "Escalas de temperatura",
+    "dificuldade": "Difícil"
+  },
+  {
+    "id": 427,
+    "categoria": "Ciência",
+    "titulo": "Unidades de medida",
+    "dificuldade": "Difícil"
+  },
+  {
+    "id": 428,
+    "categoria": "Ciência",
+    "titulo": "Tipos de rochas",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 429,
+    "categoria": "Ciência",
+    "titulo": "Tipos de nuvens",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 430,
+    "categoria": "Ciência",
+    "titulo": "Tipos de eclipse",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 431,
+    "categoria": "Automóveis",
+    "titulo": "Marcas de carros",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 432,
+    "categoria": "Automóveis",
+    "titulo": "Carros esportivos",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 433,
+    "categoria": "Automóveis",
+    "titulo": "Picapes",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 434,
+    "categoria": "Automóveis",
+    "titulo": "SUVs",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 435,
+    "categoria": "Automóveis",
+    "titulo": "Hatches famosos",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 436,
+    "categoria": "Automóveis",
+    "titulo": "Sedãs famosos",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 437,
+    "categoria": "Automóveis",
+    "titulo": "Carros elétricos",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 438,
+    "categoria": "Automóveis",
+    "titulo": "Carros híbridos",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 439,
+    "categoria": "Automóveis",
+    "titulo": "Peças de automóveis",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 440,
+    "categoria": "Automóveis",
+    "titulo": "Marcas de pneus",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 441,
+    "categoria": "Automóveis",
+    "titulo": "Marcas de motos",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 442,
+    "categoria": "Automóveis",
+    "titulo": "Tipos de combustível",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 443,
+    "categoria": "Automóveis",
+    "titulo": "Carros clássicos",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 444,
+    "categoria": "Automóveis",
+    "titulo": "Supercarros",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 445,
+    "categoria": "Automóveis",
+    "titulo": "Pilotos de Fórmula 1",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 446,
+    "categoria": "Automóveis",
+    "titulo": "Equipes de Fórmula 1",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 447,
+    "categoria": "Automóveis",
+    "titulo": "Circuitos da Fórmula 1",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 448,
+    "categoria": "Automóveis",
+    "titulo": "Marcas de caminhões",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 449,
+    "categoria": "Automóveis",
+    "titulo": "Veículos utilitários",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 450,
+    "categoria": "Automóveis",
+    "titulo": "Itens obrigatórios do carro",
+    "dificuldade": "Difícil"
+  },
+  {
+    "id": 451,
+    "categoria": "Internet",
+    "titulo": "Sites famosos",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 452,
+    "categoria": "Internet",
+    "titulo": "Redes sociais",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 453,
+    "categoria": "Internet",
+    "titulo": "Aplicativos de mensagens",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 454,
+    "categoria": "Internet",
+    "titulo": "Serviços de streaming",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 455,
+    "categoria": "Internet",
+    "titulo": "Mecanismos de busca",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 456,
+    "categoria": "Internet",
+    "titulo": "Marketplaces",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 457,
+    "categoria": "Internet",
+    "titulo": "Sites de notícias",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 458,
+    "categoria": "Internet",
+    "titulo": "Provedores de e-mail",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 459,
+    "categoria": "Internet",
+    "titulo": "Navegadores de internet",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 460,
+    "categoria": "Internet",
+    "titulo": "Serviços do Google",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 461,
+    "categoria": "Internet",
+    "titulo": "Serviços da Microsoft",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 462,
+    "categoria": "Internet",
+    "titulo": "Serviços da Meta",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 463,
+    "categoria": "Internet",
+    "titulo": "Sites de compras",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 464,
+    "categoria": "Internet",
+    "titulo": "Plataformas de vídeos",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 465,
+    "categoria": "Internet",
+    "titulo": "Plataformas de música",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 466,
+    "categoria": "Internet",
+    "titulo": "Sites de viagens",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 467,
+    "categoria": "Internet",
+    "titulo": "Sites de programação",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 468,
+    "categoria": "Internet",
+    "titulo": "Plataformas de cursos",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 469,
+    "categoria": "Internet",
+    "titulo": "Serviços de armazenamento em nuvem",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 470,
+    "categoria": "Internet",
+    "titulo": "Sites que terminam em .com",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 471,
+    "categoria": "Empresas",
+    "titulo": "Empresas de tecnologia",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 472,
+    "categoria": "Empresas",
+    "titulo": "Empresas brasileiras",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 473,
+    "categoria": "Empresas",
+    "titulo": "Empresas automobilísticas",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 474,
+    "categoria": "Empresas",
+    "titulo": "Empresas aéreas",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 475,
+    "categoria": "Empresas",
+    "titulo": "Empresas de entrega",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 476,
+    "categoria": "Empresas",
+    "titulo": "Empresas de fast-food",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 477,
+    "categoria": "Empresas",
+    "titulo": "Empresas de refrigerante",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 478,
+    "categoria": "Empresas",
+    "titulo": "Empresas de chocolate",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 479,
+    "categoria": "Empresas",
+    "titulo": "Empresas de roupas",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 480,
+    "categoria": "Empresas",
+    "titulo": "Empresas de calçados",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 481,
+    "categoria": "Empresas",
+    "titulo": "Empresas de banco",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 482,
+    "categoria": "Empresas",
+    "titulo": "Empresas de cartão de crédito",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 483,
+    "categoria": "Empresas",
+    "titulo": "Empresas de telefonia",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 484,
+    "categoria": "Empresas",
+    "titulo": "Empresas de energia",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 485,
+    "categoria": "Empresas",
+    "titulo": "Empresas de petróleo",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 486,
+    "categoria": "Empresas",
+    "titulo": "Empresas de aviação",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 487,
+    "categoria": "Empresas",
+    "titulo": "Empresas de logística",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 488,
+    "categoria": "Empresas",
+    "titulo": "Empresas de e-commerce",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 489,
+    "categoria": "Empresas",
+    "titulo": "Empresas de jogos",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 490,
+    "categoria": "Empresas",
+    "titulo": "Empresas de software",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 491,
+    "categoria": "Livros",
+    "titulo": "Livros famosos",
+    "dificuldade": "Difícil"
+  },
+  {
+    "id": 492,
+    "categoria": "Livros",
+    "titulo": "Autores brasileiros",
+    "dificuldade": "Difícil"
+  },
+  {
+    "id": 493,
+    "categoria": "Livros",
+    "titulo": "Autores estrangeiros",
+    "dificuldade": "Difícil"
+  },
+  {
+    "id": 494,
+    "categoria": "Livros",
+    "titulo": "Livros infantis",
+    "dificuldade": "Difícil"
+  },
+  {
+    "id": 495,
+    "categoria": "Livros",
+    "titulo": "Livros de fantasia",
+    "dificuldade": "Difícil"
+  },
+  {
+    "id": 496,
+    "categoria": "Livros",
+    "titulo": "Livros de terror",
+    "dificuldade": "Difícil"
+  },
+  {
+    "id": 497,
+    "categoria": "Livros",
+    "titulo": "Livros de romance",
+    "dificuldade": "Difícil"
+  },
+  {
+    "id": 498,
+    "categoria": "Livros",
+    "titulo": "Livros policiais",
+    "dificuldade": "Difícil"
+  },
+  {
+    "id": 499,
+    "categoria": "Livros",
+    "titulo": "Livros de ficção científica",
+    "dificuldade": "Difícil"
+  },
+  {
+    "id": 500,
+    "categoria": "Livros",
+    "titulo": "Personagens de Harry Potter",
+    "dificuldade": "Difícil"
+  },
+  {
+    "id": 501,
+    "categoria": "Livros",
+    "titulo": "Personagens de Percy Jackson",
+    "dificuldade": "Difícil"
+  },
+  {
+    "id": 502,
+    "categoria": "Livros",
+    "titulo": "Personagens de O Senhor dos Anéis",
+    "dificuldade": "Difícil"
+  },
+  {
+    "id": 503,
+    "categoria": "Livros",
+    "titulo": "Personagens de As Crônicas de Nárnia",
+    "dificuldade": "Difícil"
+  },
+  {
+    "id": 504,
+    "categoria": "Livros",
+    "titulo": "Escritores ganhadores do Nobel",
+    "dificuldade": "Difícil"
+  },
+  {
+    "id": 505,
+    "categoria": "Livros",
+    "titulo": "Livros adaptados para o cinema",
+    "dificuldade": "Difícil"
+  },
+  {
+    "id": 506,
+    "categoria": "Livros",
+    "titulo": "Livros brasileiros obrigatórios",
+    "dificuldade": "Difícil"
+  },
+  {
+    "id": 507,
+    "categoria": "Livros",
+    "titulo": "Livros publicados no século XXI",
+    "dificuldade": "Difícil"
+  },
+  {
+    "id": 508,
+    "categoria": "Livros",
+    "titulo": "Livros clássicos",
+    "dificuldade": "Difícil"
+  },
+  {
+    "id": 509,
+    "categoria": "Livros",
+    "titulo": "Poetas brasileiros",
+    "dificuldade": "Difícil"
+  },
+  {
+    "id": 510,
+    "categoria": "Livros",
+    "titulo": "Livros de aventura",
+    "dificuldade": "Difícil"
+  },
+  {
+    "id": 511,
+    "categoria": "Bebidas",
+    "titulo": "Refrigerantes",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 512,
+    "categoria": "Bebidas",
+    "titulo": "Sucos naturais",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 513,
+    "categoria": "Bebidas",
+    "titulo": "Drinks famosos",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 514,
+    "categoria": "Bebidas",
+    "titulo": "Cafés famosos",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 515,
+    "categoria": "Bebidas",
+    "titulo": "Chás",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 516,
+    "categoria": "Bebidas",
+    "titulo": "Energéticos",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 517,
+    "categoria": "Bebidas",
+    "titulo": "Águas minerais",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 518,
+    "categoria": "Bebidas",
+    "titulo": "Cervejas brasileiras",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 519,
+    "categoria": "Bebidas",
+    "titulo": "Cervejas internacionais",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 520,
+    "categoria": "Bebidas",
+    "titulo": "Whiskies famosos",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 521,
+    "categoria": "Bebidas",
+    "titulo": "Vinhos famosos",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 522,
+    "categoria": "Bebidas",
+    "titulo": "Destilados",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 523,
+    "categoria": "Bebidas",
+    "titulo": "Licores",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 524,
+    "categoria": "Bebidas",
+    "titulo": "Bebidas típicas brasileiras",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 525,
+    "categoria": "Bebidas",
+    "titulo": "Bebidas mexicanas",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 526,
+    "categoria": "Bebidas",
+    "titulo": "Bebidas italianas",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 527,
+    "categoria": "Bebidas",
+    "titulo": "Bebidas sem álcool",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 528,
+    "categoria": "Bebidas",
+    "titulo": "Coquetéis clássicos",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 529,
+    "categoria": "Bebidas",
+    "titulo": "Marcas de café",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 530,
+    "categoria": "Bebidas",
+    "titulo": "Marcas de chá",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 531,
+    "categoria": "TV",
+    "titulo": "Novelas brasileiras",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 532,
+    "categoria": "TV",
+    "titulo": "Programas da Globo",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 533,
+    "categoria": "TV",
+    "titulo": "Programas do SBT",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 534,
+    "categoria": "TV",
+    "titulo": "Programas da Record",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 535,
+    "categoria": "TV",
+    "titulo": "Desenhos do Cartoon Network",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 536,
+    "categoria": "TV",
+    "titulo": "Desenhos da Nickelodeon",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 537,
+    "categoria": "TV",
+    "titulo": "Desenhos do Disney Channel",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 538,
+    "categoria": "TV",
+    "titulo": "Apresentadores brasileiros",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 539,
+    "categoria": "TV",
+    "titulo": "Reality shows",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 540,
+    "categoria": "TV",
+    "titulo": "Personagens de Chaves",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 541,
+    "categoria": "TV",
+    "titulo": "Personagens de Chapolin",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 542,
+    "categoria": "TV",
+    "titulo": "Programas infantis",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 543,
+    "categoria": "TV",
+    "titulo": "Jornais de televisão",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 544,
+    "categoria": "TV",
+    "titulo": "Canais de TV",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 545,
+    "categoria": "TV",
+    "titulo": "Personagens da Turma da Mônica",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 546,
+    "categoria": "TV",
+    "titulo": "Novelas mexicanas",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 547,
+    "categoria": "TV",
+    "titulo": "Personagens dos Simpsons",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 548,
+    "categoria": "TV",
+    "titulo": "Personagens de Bob Esponja",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 549,
+    "categoria": "TV",
+    "titulo": "Personagens de South Park",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 550,
+    "categoria": "TV",
+    "titulo": "Séries exibidas na TV aberta",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 551,
+    "categoria": "YouTube",
+    "titulo": "Youtubers brasileiros",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 552,
+    "categoria": "YouTube",
+    "titulo": "Youtubers de games",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 553,
+    "categoria": "YouTube",
+    "titulo": "Youtubers de humor",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 554,
+    "categoria": "YouTube",
+    "titulo": "Youtubers de tecnologia",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 555,
+    "categoria": "YouTube",
+    "titulo": "Streamers brasileiros",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 556,
+    "categoria": "YouTube",
+    "titulo": "Streamers da Twitch",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 557,
+    "categoria": "YouTube",
+    "titulo": "Podcasts brasileiros",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 558,
+    "categoria": "YouTube",
+    "titulo": "Podcasters famosos",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 559,
+    "categoria": "YouTube",
+    "titulo": "Canais de culinária",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 560,
+    "categoria": "YouTube",
+    "titulo": "Canais de ciência",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 561,
+    "categoria": "YouTube",
+    "titulo": "Canais de curiosidades",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 562,
+    "categoria": "YouTube",
+    "titulo": "Canais de futebol",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 563,
+    "categoria": "YouTube",
+    "titulo": "Influenciadores brasileiros",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 564,
+    "categoria": "YouTube",
+    "titulo": "Influenciadores internacionais",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 565,
+    "categoria": "YouTube",
+    "titulo": "TikTokers famosos",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 566,
+    "categoria": "YouTube",
+    "titulo": "Criadores de conteúdo de viagens",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 567,
+    "categoria": "YouTube",
+    "titulo": "Criadores de conteúdo automotivo",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 568,
+    "categoria": "YouTube",
+    "titulo": "Criadores de conteúdo de programação",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 569,
+    "categoria": "YouTube",
+    "titulo": "Criadores de conteúdo de música",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 570,
+    "categoria": "YouTube",
+    "titulo": "Criadores de conteúdo de educação",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 571,
+    "categoria": "Mitologia",
+    "titulo": "Deuses gregos",
+    "dificuldade": "Difícil"
+  },
+  {
+    "id": 572,
+    "categoria": "Mitologia",
+    "titulo": "Titãs gregos",
+    "dificuldade": "Difícil"
+  },
+  {
+    "id": 573,
+    "categoria": "Mitologia",
+    "titulo": "Heróis gregos",
+    "dificuldade": "Difícil"
+  },
+  {
+    "id": 574,
+    "categoria": "Mitologia",
+    "titulo": "Monstros da mitologia grega",
+    "dificuldade": "Difícil"
+  },
+  {
+    "id": 575,
+    "categoria": "Mitologia",
+    "titulo": "Deuses romanos",
+    "dificuldade": "Difícil"
+  },
+  {
+    "id": 576,
+    "categoria": "Mitologia",
+    "titulo": "Criaturas nórdicas",
+    "dificuldade": "Difícil"
+  },
+  {
+    "id": 577,
+    "categoria": "Mitologia",
+    "titulo": "Deuses nórdicos",
+    "dificuldade": "Difícil"
+  },
+  {
+    "id": 578,
+    "categoria": "Mitologia",
+    "titulo": "Valquírias",
+    "dificuldade": "Difícil"
+  },
+  {
+    "id": 579,
+    "categoria": "Mitologia",
+    "titulo": "Criaturas egípcias",
+    "dificuldade": "Difícil"
+  },
+  {
+    "id": 580,
+    "categoria": "Mitologia",
+    "titulo": "Deuses egípcios",
+    "dificuldade": "Difícil"
+  },
+  {
+    "id": 581,
+    "categoria": "Mitologia",
+    "titulo": "Criaturas japonesas",
+    "dificuldade": "Difícil"
+  },
+  {
+    "id": 582,
+    "categoria": "Mitologia",
+    "titulo": "Lendas brasileiras",
+    "dificuldade": "Difícil"
+  },
+  {
+    "id": 583,
+    "categoria": "Mitologia",
+    "titulo": "Personagens do folclore brasileiro",
+    "dificuldade": "Difícil"
+  },
+  {
+    "id": 584,
+    "categoria": "Mitologia",
+    "titulo": "Lendas urbanas",
+    "dificuldade": "Difícil"
+  },
+  {
+    "id": 585,
+    "categoria": "Mitologia",
+    "titulo": "Criaturas medievais",
+    "dificuldade": "Difícil"
+  },
+  {
+    "id": 586,
+    "categoria": "Mitologia",
+    "titulo": "Dragões famosos",
+    "dificuldade": "Difícil"
+  },
+  {
+    "id": 587,
+    "categoria": "Mitologia",
+    "titulo": "Espadas lendárias",
+    "dificuldade": "Difícil"
+  },
+  {
+    "id": 588,
+    "categoria": "Mitologia",
+    "titulo": "Artefatos mitológicos",
+    "dificuldade": "Difícil"
+  },
+  {
+    "id": 589,
+    "categoria": "Mitologia",
+    "titulo": "Oráculos famosos",
+    "dificuldade": "Difícil"
+  },
+  {
+    "id": 590,
+    "categoria": "Mitologia",
+    "titulo": "Semideuses famosos",
+    "dificuldade": "Difícil"
+  },
+  {
+    "id": 591,
+    "categoria": "Profissões",
+    "titulo": "Profissões da área da saúde",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 592,
+    "categoria": "Profissões",
+    "titulo": "Profissões da tecnologia",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 593,
+    "categoria": "Profissões",
+    "titulo": "Profissões da engenharia",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 594,
+    "categoria": "Profissões",
+    "titulo": "Profissões da educação",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 595,
+    "categoria": "Profissões",
+    "titulo": "Profissões da segurança pública",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 596,
+    "categoria": "Profissões",
+    "titulo": "Profissões da construção civil",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 597,
+    "categoria": "Profissões",
+    "titulo": "Profissões da gastronomia",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 598,
+    "categoria": "Profissões",
+    "titulo": "Profissões da aviação",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 599,
+    "categoria": "Profissões",
+    "titulo": "Profissões do esporte",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 600,
+    "categoria": "Profissões",
+    "titulo": "Profissões da música",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 601,
+    "categoria": "Profissões",
+    "titulo": "Profissões do cinema",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 602,
+    "categoria": "Profissões",
+    "titulo": "Profissões da televisão",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 603,
+    "categoria": "Profissões",
+    "titulo": "Profissões jurídicas",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 604,
+    "categoria": "Profissões",
+    "titulo": "Profissões militares",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 605,
+    "categoria": "Profissões",
+    "titulo": "Profissões que usam uniforme",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 606,
+    "categoria": "Profissões",
+    "titulo": "Profissões criativas",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 607,
+    "categoria": "Profissões",
+    "titulo": "Profissões que trabalham ao ar livre",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 608,
+    "categoria": "Profissões",
+    "titulo": "Profissões que trabalham de madrugada",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 609,
+    "categoria": "Profissões",
+    "titulo": "Profissões que usam computador",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 610,
+    "categoria": "Profissões",
+    "titulo": "Profissões autônomas",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 611,
+    "categoria": "Datas Comemorativas",
+    "titulo": "Feriados brasileiros",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 612,
+    "categoria": "Datas Comemorativas",
+    "titulo": "Datas comemorativas mundiais",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 613,
+    "categoria": "Datas Comemorativas",
+    "titulo": "Festas populares",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 614,
+    "categoria": "Datas Comemorativas",
+    "titulo": "Carnavais famosos",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 615,
+    "categoria": "Datas Comemorativas",
+    "titulo": "Festas juninas",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 616,
+    "categoria": "Datas Comemorativas",
+    "titulo": "Festas religiosas",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 617,
+    "categoria": "Datas Comemorativas",
+    "titulo": "Celebrações de Ano Novo",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 618,
+    "categoria": "Datas Comemorativas",
+    "titulo": "Tradições de Natal",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 619,
+    "categoria": "Datas Comemorativas",
+    "titulo": "Símbolos da Páscoa",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 620,
+    "categoria": "Datas Comemorativas",
+    "titulo": "Festas típicas brasileiras",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 621,
+    "categoria": "Datas Comemorativas",
+    "titulo": "Datas históricas brasileiras",
+    "dificuldade": "Difícil"
+  },
+  {
+    "id": 622,
+    "categoria": "Datas Comemorativas",
+    "titulo": "Eventos esportivos mundiais",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 623,
+    "categoria": "Datas Comemorativas",
+    "titulo": "Eventos culturais",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 624,
+    "categoria": "Datas Comemorativas",
+    "titulo": "Festivais de música",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 625,
+    "categoria": "Datas Comemorativas",
+    "titulo": "Festivais gastronômicos",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 626,
+    "categoria": "Datas Comemorativas",
+    "titulo": "Festas regionais brasileiras",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 627,
+    "categoria": "Datas Comemorativas",
+    "titulo": "Feriados internacionais",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 628,
+    "categoria": "Datas Comemorativas",
+    "titulo": "Eventos tecnológicos",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 629,
+    "categoria": "Datas Comemorativas",
+    "titulo": "Eventos científicos",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 630,
+    "categoria": "Datas Comemorativas",
+    "titulo": "Comemorações escolares",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 631,
+    "categoria": "Criatividade",
+    "titulo": "Coisas que têm rodas",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 632,
+    "categoria": "Criatividade",
+    "titulo": "Coisas que fazem barulho",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 633,
+    "categoria": "Criatividade",
+    "titulo": "Coisas que voam",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 634,
+    "categoria": "Criatividade",
+    "titulo": "Coisas que afundam",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 635,
+    "categoria": "Criatividade",
+    "titulo": "Coisas que flutuam",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 636,
+    "categoria": "Criatividade",
+    "titulo": "Coisas que quebram facilmente",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 637,
+    "categoria": "Criatividade",
+    "titulo": "Coisas transparentes",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 638,
+    "categoria": "Criatividade",
+    "titulo": "Coisas redondas",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 639,
+    "categoria": "Criatividade",
+    "titulo": "Coisas quadradas",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 640,
+    "categoria": "Criatividade",
+    "titulo": "Coisas feitas de madeira",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 641,
+    "categoria": "Criatividade",
+    "titulo": "Coisas feitas de vidro",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 642,
+    "categoria": "Criatividade",
+    "titulo": "Coisas feitas de metal",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 643,
+    "categoria": "Criatividade",
+    "titulo": "Coisas feitas de plástico",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 644,
+    "categoria": "Criatividade",
+    "titulo": "Coisas que brilham",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 645,
+    "categoria": "Criatividade",
+    "titulo": "Coisas que esquentam",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 646,
+    "categoria": "Criatividade",
+    "titulo": "Coisas que esfriam",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 647,
+    "categoria": "Criatividade",
+    "titulo": "Coisas pesadas",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 648,
+    "categoria": "Criatividade",
+    "titulo": "Coisas leves",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 649,
+    "categoria": "Criatividade",
+    "titulo": "Coisas pequenas",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 650,
+    "categoria": "Criatividade",
+    "titulo": "Coisas gigantes",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 651,
+    "categoria": "Criatividade",
+    "titulo": "Coisas encontradas em um hospital",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 652,
+    "categoria": "Criatividade",
+    "titulo": "Coisas encontradas em um aeroporto",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 653,
+    "categoria": "Criatividade",
+    "titulo": "Coisas encontradas em um shopping",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 654,
+    "categoria": "Criatividade",
+    "titulo": "Coisas encontradas em um estádio",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 655,
+    "categoria": "Criatividade",
+    "titulo": "Coisas encontradas em uma fazenda",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 656,
+    "categoria": "Criatividade",
+    "titulo": "Coisas encontradas em um zoológico",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 657,
+    "categoria": "Criatividade",
+    "titulo": "Coisas encontradas em um restaurante",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 658,
+    "categoria": "Criatividade",
+    "titulo": "Coisas encontradas em um cinema",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 659,
+    "categoria": "Criatividade",
+    "titulo": "Coisas encontradas em um hotel",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 660,
+    "categoria": "Criatividade",
+    "titulo": "Coisas encontradas em um parque",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 661,
+    "categoria": "Criatividade",
+    "titulo": "Coisas encontradas em uma igreja",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 662,
+    "categoria": "Criatividade",
+    "titulo": "Coisas encontradas em um banco",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 663,
+    "categoria": "Criatividade",
+    "titulo": "Coisas encontradas em uma padaria",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 664,
+    "categoria": "Criatividade",
+    "titulo": "Coisas encontradas em um açougue",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 665,
+    "categoria": "Criatividade",
+    "titulo": "Coisas encontradas em um posto de gasolina",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 666,
+    "categoria": "Criatividade",
+    "titulo": "Coisas encontradas em uma farmácia",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 667,
+    "categoria": "Criatividade",
+    "titulo": "Coisas encontradas em um laboratório",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 668,
+    "categoria": "Criatividade",
+    "titulo": "Coisas encontradas em uma oficina",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 669,
+    "categoria": "Criatividade",
+    "titulo": "Coisas encontradas em uma academia",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 670,
+    "categoria": "Criatividade",
+    "titulo": "Coisas encontradas em uma piscina",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 671,
+    "categoria": "Humor",
+    "titulo": "Piores desculpas para chegar atrasado",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 672,
+    "categoria": "Humor",
+    "titulo": "Mentiras que todo mundo já contou",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 673,
+    "categoria": "Humor",
+    "titulo": "Motivos para faltar ao trabalho",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 674,
+    "categoria": "Humor",
+    "titulo": "Motivos para faltar à escola",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 675,
+    "categoria": "Humor",
+    "titulo": "Coisas que dão azar",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 676,
+    "categoria": "Humor",
+    "titulo": "Situações constrangedoras",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 677,
+    "categoria": "Humor",
+    "titulo": "Coisas que irritam",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 678,
+    "categoria": "Humor",
+    "titulo": "Coisas que dão medo",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 679,
+    "categoria": "Humor",
+    "titulo": "Coisas que fazem rir",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 680,
+    "categoria": "Humor",
+    "titulo": "Coisas que ninguém gosta de ouvir",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 681,
+    "categoria": "Humor",
+    "titulo": "Coisas estranhas para comer",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 682,
+    "categoria": "Humor",
+    "titulo": "Presentes ruins",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 683,
+    "categoria": "Humor",
+    "titulo": "Presentes que ninguém quer ganhar",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 684,
+    "categoria": "Humor",
+    "titulo": "Coisas que só acontecem no Brasil",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 685,
+    "categoria": "Humor",
+    "titulo": "Situações vergonhosas",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 686,
+    "categoria": "Humor",
+    "titulo": "Desculpas esfarrapadas",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 687,
+    "categoria": "Humor",
+    "titulo": "Piores presentes de casamento",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 688,
+    "categoria": "Humor",
+    "titulo": "Coisas que você faria se fosse invisível",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 689,
+    "categoria": "Humor",
+    "titulo": "Coisas que dão preguiça",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 690,
+    "categoria": "Humor",
+    "titulo": "Coisas que dão vergonha alheia",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 691,
+    "categoria": "Objetos",
+    "titulo": "Objetos que usam pilha",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 692,
+    "categoria": "Objetos",
+    "titulo": "Objetos que usam bateria",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 693,
+    "categoria": "Objetos",
+    "titulo": "Objetos que precisam de tomada",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 694,
+    "categoria": "Objetos",
+    "titulo": "Objetos de cozinha",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 695,
+    "categoria": "Objetos",
+    "titulo": "Objetos de escritório",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 696,
+    "categoria": "Objetos",
+    "titulo": "Objetos escolares",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 697,
+    "categoria": "Objetos",
+    "titulo": "Objetos de banheiro",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 698,
+    "categoria": "Objetos",
+    "titulo": "Objetos de jardim",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 699,
+    "categoria": "Objetos",
+    "titulo": "Objetos que cabem no bolso",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 700,
+    "categoria": "Objetos",
+    "titulo": "Objetos que cabem em uma mochila",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 701,
+    "categoria": "Objetos",
+    "titulo": "Objetos caros",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 702,
+    "categoria": "Objetos",
+    "titulo": "Objetos baratos",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 703,
+    "categoria": "Objetos",
+    "titulo": "Objetos antigos",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 704,
+    "categoria": "Objetos",
+    "titulo": "Objetos modernos",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 705,
+    "categoria": "Objetos",
+    "titulo": "Objetos eletrônicos",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 706,
+    "categoria": "Objetos",
+    "titulo": "Objetos de decoração",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 707,
+    "categoria": "Objetos",
+    "titulo": "Objetos de madeira",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 708,
+    "categoria": "Objetos",
+    "titulo": "Objetos de vidro",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 709,
+    "categoria": "Objetos",
+    "titulo": "Objetos de ferro",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 710,
+    "categoria": "Objetos",
+    "titulo": "Objetos de plástico",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 711,
+    "categoria": "Cotidiano",
+    "titulo": "Coisas que você faz no domingo",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 712,
+    "categoria": "Cotidiano",
+    "titulo": "Coisas para fazer nas férias",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 713,
+    "categoria": "Cotidiano",
+    "titulo": "Coisas para fazer quando chove",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 714,
+    "categoria": "Cotidiano",
+    "titulo": "Coisas para fazer no verão",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 715,
+    "categoria": "Cotidiano",
+    "titulo": "Coisas para fazer no inverno",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 716,
+    "categoria": "Cotidiano",
+    "titulo": "Coisas para fazer em casa",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 717,
+    "categoria": "Cotidiano",
+    "titulo": "Coisas para fazer ao ar livre",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 718,
+    "categoria": "Cotidiano",
+    "titulo": "Coisas que você esquece com frequência",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 719,
+    "categoria": "Cotidiano",
+    "titulo": "Coisas que você perde facilmente",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 720,
+    "categoria": "Cotidiano",
+    "titulo": "Coisas que você empresta",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 721,
+    "categoria": "Cotidiano",
+    "titulo": "Coisas que você nunca empresta",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 722,
+    "categoria": "Cotidiano",
+    "titulo": "Coisas que você compra todo mês",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 723,
+    "categoria": "Cotidiano",
+    "titulo": "Coisas que acabam rápido",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 724,
+    "categoria": "Cotidiano",
+    "titulo": "Coisas que duram muitos anos",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 725,
+    "categoria": "Cotidiano",
+    "titulo": "Coisas que precisam de manutenção",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 726,
+    "categoria": "Cotidiano",
+    "titulo": "Coisas que fazem sujeira",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 727,
+    "categoria": "Cotidiano",
+    "titulo": "Coisas que quebram com facilidade",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 728,
+    "categoria": "Cotidiano",
+    "titulo": "Coisas que todo mundo deveria aprender",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 729,
+    "categoria": "Cotidiano",
+    "titulo": "Coisas úteis no dia a dia",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 730,
+    "categoria": "Cotidiano",
+    "titulo": "Coisas que economizam tempo",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 731,
+    "categoria": "Criatividade",
+    "titulo": "Coisas que têm cheiro ruim",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 732,
+    "categoria": "Criatividade",
+    "titulo": "Coisas que têm cheiro bom",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 733,
+    "categoria": "Criatividade",
+    "titulo": "Coisas que podem explodir",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 734,
+    "categoria": "Criatividade",
+    "titulo": "Coisas que podem pegar fogo",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 735,
+    "categoria": "Criatividade",
+    "titulo": "Coisas que podem congelar",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 736,
+    "categoria": "Criatividade",
+    "titulo": "Coisas que podem cortar",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 737,
+    "categoria": "Criatividade",
+    "titulo": "Coisas que podem machucar",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 738,
+    "categoria": "Criatividade",
+    "titulo": "Coisas perigosas",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 739,
+    "categoria": "Criatividade",
+    "titulo": "Coisas assustadoras",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 740,
+    "categoria": "Criatividade",
+    "titulo": "Coisas nojentas",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 741,
+    "categoria": "Criatividade",
+    "titulo": "Coisas fofas",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 742,
+    "categoria": "Criatividade",
+    "titulo": "Coisas caras",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 743,
+    "categoria": "Criatividade",
+    "titulo": "Coisas baratas",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 744,
+    "categoria": "Criatividade",
+    "titulo": "Coisas raras",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 745,
+    "categoria": "Criatividade",
+    "titulo": "Coisas antigas",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 746,
+    "categoria": "Criatividade",
+    "titulo": "Coisas modernas",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 747,
+    "categoria": "Criatividade",
+    "titulo": "Coisas que fazem sucesso",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 748,
+    "categoria": "Criatividade",
+    "titulo": "Coisas que ninguém usa mais",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 749,
+    "categoria": "Criatividade",
+    "titulo": "Coisas difíceis de encontrar",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 750,
+    "categoria": "Criatividade",
+    "titulo": "Coisas fáceis de perder",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 751,
+    "categoria": "Situações",
+    "titulo": "Motivos para pedir demissão",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 752,
+    "categoria": "Situações",
+    "titulo": "Motivos para ser demitido",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 753,
+    "categoria": "Situações",
+    "titulo": "Motivos para comemorar",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 754,
+    "categoria": "Situações",
+    "titulo": "Motivos para chorar",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 755,
+    "categoria": "Situações",
+    "titulo": "Motivos para sorrir",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 756,
+    "categoria": "Situações",
+    "titulo": "Motivos para correr",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 757,
+    "categoria": "Situações",
+    "titulo": "Motivos para gritar",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 758,
+    "categoria": "Situações",
+    "titulo": "Motivos para ligar para alguém",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 759,
+    "categoria": "Situações",
+    "titulo": "Motivos para viajar",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 760,
+    "categoria": "Situações",
+    "titulo": "Motivos para cancelar uma viagem",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 761,
+    "categoria": "Situações",
+    "titulo": "Motivos para mudar de cidade",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 762,
+    "categoria": "Situações",
+    "titulo": "Motivos para mudar de emprego",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 763,
+    "categoria": "Situações",
+    "titulo": "Motivos para estudar",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 764,
+    "categoria": "Situações",
+    "titulo": "Motivos para economizar dinheiro",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 765,
+    "categoria": "Situações",
+    "titulo": "Motivos para comprar um carro",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 766,
+    "categoria": "Situações",
+    "titulo": "Motivos para comprar uma casa",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 767,
+    "categoria": "Situações",
+    "titulo": "Motivos para faltar ao trabalho",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 768,
+    "categoria": "Situações",
+    "titulo": "Motivos para faltar à aula",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 769,
+    "categoria": "Situações",
+    "titulo": "Motivos para acordar cedo",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 770,
+    "categoria": "Situações",
+    "titulo": "Motivos para dormir tarde",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 771,
+    "categoria": "Casa",
+    "titulo": "Coisas que ficam em cima da mesa",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 772,
+    "categoria": "Casa",
+    "titulo": "Coisas que ficam debaixo da cama",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 773,
+    "categoria": "Casa",
+    "titulo": "Coisas que ficam na geladeira",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 774,
+    "categoria": "Casa",
+    "titulo": "Coisas que ficam no freezer",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 775,
+    "categoria": "Casa",
+    "titulo": "Coisas que ficam no guarda-roupa",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 776,
+    "categoria": "Casa",
+    "titulo": "Coisas que ficam na garagem",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 777,
+    "categoria": "Casa",
+    "titulo": "Coisas que ficam na lavanderia",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 778,
+    "categoria": "Casa",
+    "titulo": "Coisas que ficam no quintal",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 779,
+    "categoria": "Casa",
+    "titulo": "Coisas que ficam no telhado",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 780,
+    "categoria": "Casa",
+    "titulo": "Coisas encontradas no sótão",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 781,
+    "categoria": "Casa",
+    "titulo": "Coisas encontradas no porão",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 782,
+    "categoria": "Casa",
+    "titulo": "Coisas que precisam ser lavadas",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 783,
+    "categoria": "Casa",
+    "titulo": "Coisas que precisam ser consertadas",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 784,
+    "categoria": "Casa",
+    "titulo": "Coisas que precisam ser pintadas",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 785,
+    "categoria": "Casa",
+    "titulo": "Coisas que precisam ser organizadas",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 786,
+    "categoria": "Casa",
+    "titulo": "Coisas que acumulam poeira",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 787,
+    "categoria": "Casa",
+    "titulo": "Coisas que fazem bagunça",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 788,
+    "categoria": "Casa",
+    "titulo": "Coisas que deixam a casa cheirosa",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 789,
+    "categoria": "Casa",
+    "titulo": "Coisas que quebram facilmente",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 790,
+    "categoria": "Casa",
+    "titulo": "Coisas que toda casa tem",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 791,
+    "categoria": "Pessoas",
+    "titulo": "Coisas que toda mãe fala",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 792,
+    "categoria": "Pessoas",
+    "titulo": "Coisas que todo pai fala",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 793,
+    "categoria": "Pessoas",
+    "titulo": "Coisas que professores falam",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 794,
+    "categoria": "Pessoas",
+    "titulo": "Coisas que médicos falam",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 795,
+    "categoria": "Pessoas",
+    "titulo": "Coisas que crianças fazem",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 796,
+    "categoria": "Pessoas",
+    "titulo": "Coisas que adolescentes fazem",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 797,
+    "categoria": "Pessoas",
+    "titulo": "Coisas que idosos fazem",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 798,
+    "categoria": "Pessoas",
+    "titulo": "Coisas que casais fazem",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 799,
+    "categoria": "Pessoas",
+    "titulo": "Coisas que amigos fazem juntos",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 800,
+    "categoria": "Pessoas",
+    "titulo": "Coisas que vizinhos fazem",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 801,
+    "categoria": "Pessoas",
+    "titulo": "Coisas que um cachorro faz",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 802,
+    "categoria": "Pessoas",
+    "titulo": "Coisas que um gato faz",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 803,
+    "categoria": "Pessoas",
+    "titulo": "Coisas que um bebê faz",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 804,
+    "categoria": "Pessoas",
+    "titulo": "Coisas que deixam alguém bravo",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 805,
+    "categoria": "Pessoas",
+    "titulo": "Coisas que deixam alguém feliz",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 806,
+    "categoria": "Pessoas",
+    "titulo": "Coisas que deixam alguém nervoso",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 807,
+    "categoria": "Pessoas",
+    "titulo": "Coisas que deixam alguém com vergonha",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 808,
+    "categoria": "Pessoas",
+    "titulo": "Coisas que deixam alguém apaixonado",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 809,
+    "categoria": "Pessoas",
+    "titulo": "Coisas que fazem uma criança chorar",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 810,
+    "categoria": "Pessoas",
+    "titulo": "Coisas que fazem um adulto reclamar",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 811,
+    "categoria": "Diversos",
+    "titulo": "Coisas que começam com fogo",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 812,
+    "categoria": "Diversos",
+    "titulo": "Coisas que têm asas",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 813,
+    "categoria": "Diversos",
+    "titulo": "Coisas que têm pernas",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 814,
+    "categoria": "Diversos",
+    "titulo": "Coisas que têm olhos",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 815,
+    "categoria": "Diversos",
+    "titulo": "Coisas que têm dentes",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 816,
+    "categoria": "Diversos",
+    "titulo": "Coisas que têm motor",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 817,
+    "categoria": "Diversos",
+    "titulo": "Coisas que funcionam com pilha",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 818,
+    "categoria": "Diversos",
+    "titulo": "Coisas que funcionam com gasolina",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 819,
+    "categoria": "Diversos",
+    "titulo": "Coisas que usam internet",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 820,
+    "categoria": "Diversos",
+    "titulo": "Coisas que têm tela",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 821,
+    "categoria": "Diversos",
+    "titulo": "Coisas que emitem luz",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 822,
+    "categoria": "Diversos",
+    "titulo": "Coisas que fazem sombra",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 823,
+    "categoria": "Diversos",
+    "titulo": "Coisas que podem molhar",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 824,
+    "categoria": "Diversos",
+    "titulo": "Coisas que podem voar",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 825,
+    "categoria": "Diversos",
+    "titulo": "Coisas que têm tampa",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 826,
+    "categoria": "Diversos",
+    "titulo": "Coisas que têm botão",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 827,
+    "categoria": "Diversos",
+    "titulo": "Coisas que têm zíper",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 828,
+    "categoria": "Diversos",
+    "titulo": "Coisas que têm rodas",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 829,
+    "categoria": "Diversos",
+    "titulo": "Coisas que cabem em uma mala",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 830,
+    "categoria": "Diversos",
+    "titulo": "Coisas que você leva para a praia",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 831,
+    "categoria": "Palavras",
+    "titulo": "Palavras com apenas 3 letras",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 832,
+    "categoria": "Palavras",
+    "titulo": "Palavras com apenas 4 letras",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 833,
+    "categoria": "Palavras",
+    "titulo": "Palavras com apenas 5 letras",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 834,
+    "categoria": "Palavras",
+    "titulo": "Palavras terminadas em A",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 835,
+    "categoria": "Palavras",
+    "titulo": "Palavras terminadas em O",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 836,
+    "categoria": "Palavras",
+    "titulo": "Palavras terminadas em AR",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 837,
+    "categoria": "Palavras",
+    "titulo": "Palavras terminadas em ER",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 838,
+    "categoria": "Palavras",
+    "titulo": "Palavras terminadas em IR",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 839,
+    "categoria": "Palavras",
+    "titulo": "Palavras com acento",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 840,
+    "categoria": "Palavras",
+    "titulo": "Palavras sem vogais repetidas",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 841,
+    "categoria": "Palavras",
+    "titulo": "Palavras com letra dupla",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 842,
+    "categoria": "Palavras",
+    "titulo": "Palavras no plural",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 843,
+    "categoria": "Palavras",
+    "titulo": "Palavras no singular",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 844,
+    "categoria": "Palavras",
+    "titulo": "Palavras difíceis de escrever",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 845,
+    "categoria": "Palavras",
+    "titulo": "Palavras difíceis de pronunciar",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 846,
+    "categoria": "Palavras",
+    "titulo": "Palavras engraçadas",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 847,
+    "categoria": "Palavras",
+    "titulo": "Palavras usadas na internet",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 848,
+    "categoria": "Palavras",
+    "titulo": "Palavras em inglês conhecidas",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 849,
+    "categoria": "Palavras",
+    "titulo": "Palavras que rimam com amor",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 850,
+    "categoria": "Palavras",
+    "titulo": "Palavras que rimam com coração",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 851,
+    "categoria": "Escola",
+    "titulo": "Matérias escolares",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 852,
+    "categoria": "Escola",
+    "titulo": "Objetos da mochila",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 853,
+    "categoria": "Escola",
+    "titulo": "Coisas da sala de aula",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 854,
+    "categoria": "Escola",
+    "titulo": "Profissões da escola",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 855,
+    "categoria": "Escola",
+    "titulo": "Coisas da biblioteca",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 856,
+    "categoria": "Escola",
+    "titulo": "Materiais de desenho",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 857,
+    "categoria": "Escola",
+    "titulo": "Materiais de matemática",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 858,
+    "categoria": "Escola",
+    "titulo": "Materiais de laboratório",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 859,
+    "categoria": "Escola",
+    "titulo": "Coisas encontradas em uma faculdade",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 860,
+    "categoria": "Escola",
+    "titulo": "Cursos universitários",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 861,
+    "categoria": "Escola",
+    "titulo": "Cursos técnicos",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 862,
+    "categoria": "Escola",
+    "titulo": "Atividades escolares",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 863,
+    "categoria": "Escola",
+    "titulo": "Eventos escolares",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 864,
+    "categoria": "Escola",
+    "titulo": "Uniformes escolares",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 865,
+    "categoria": "Escola",
+    "titulo": "Esportes escolares",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 866,
+    "categoria": "Escola",
+    "titulo": "Coisas que um professor usa",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 867,
+    "categoria": "Escola",
+    "titulo": "Coisas que um aluno esquece",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 868,
+    "categoria": "Escola",
+    "titulo": "Motivos para tirar nota baixa",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 869,
+    "categoria": "Escola",
+    "titulo": "Motivos para faltar à aula",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 870,
+    "categoria": "Escola",
+    "titulo": "Excusas para não entregar um trabalho",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 871,
+    "categoria": "Dinheiro",
+    "titulo": "Moedas do mundo",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 872,
+    "categoria": "Dinheiro",
+    "titulo": "Bancos brasileiros",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 873,
+    "categoria": "Dinheiro",
+    "titulo": "Cartões de crédito",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 874,
+    "categoria": "Dinheiro",
+    "titulo": "Formas de pagamento",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 875,
+    "categoria": "Dinheiro",
+    "titulo": "Investimentos",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 876,
+    "categoria": "Dinheiro",
+    "titulo": "Impostos brasileiros",
+    "dificuldade": "Difícil"
+  },
+  {
+    "id": 877,
+    "categoria": "Dinheiro",
+    "titulo": "Despesas mensais",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 878,
+    "categoria": "Dinheiro",
+    "titulo": "Coisas caras para comprar",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 879,
+    "categoria": "Dinheiro",
+    "titulo": "Coisas baratas para comprar",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 880,
+    "categoria": "Dinheiro",
+    "titulo": "Formas de economizar dinheiro",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 881,
+    "categoria": "Dinheiro",
+    "titulo": "Profissões que ganham bem",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 882,
+    "categoria": "Dinheiro",
+    "titulo": "Profissões mal remuneradas",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 883,
+    "categoria": "Dinheiro",
+    "titulo": "Coisas que aumentam de preço",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 884,
+    "categoria": "Dinheiro",
+    "titulo": "Coisas que ficam em promoção",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 885,
+    "categoria": "Dinheiro",
+    "titulo": "Lojas famosas",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 886,
+    "categoria": "Dinheiro",
+    "titulo": "Bolsas de valores",
+    "dificuldade": "Difícil"
+  },
+  {
+    "id": 887,
+    "categoria": "Dinheiro",
+    "titulo": "Empresas listadas na bolsa",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 888,
+    "categoria": "Dinheiro",
+    "titulo": "Criptomoedas",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 889,
+    "categoria": "Dinheiro",
+    "titulo": "Bancos digitais",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 890,
+    "categoria": "Dinheiro",
+    "titulo": "Carteiras digitais",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 891,
+    "categoria": "Comportamento",
+    "titulo": "Qualidades de uma pessoa",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 892,
+    "categoria": "Comportamento",
+    "titulo": "Defeitos de uma pessoa",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 893,
+    "categoria": "Comportamento",
+    "titulo": "Hábitos saudáveis",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 894,
+    "categoria": "Comportamento",
+    "titulo": "Hábitos ruins",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 895,
+    "categoria": "Comportamento",
+    "titulo": "Coisas que deixam alguém feliz",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 896,
+    "categoria": "Comportamento",
+    "titulo": "Coisas que deixam alguém triste",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 897,
+    "categoria": "Comportamento",
+    "titulo": "Coisas que irritam qualquer pessoa",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 898,
+    "categoria": "Comportamento",
+    "titulo": "Coisas que dão vergonha",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 899,
+    "categoria": "Comportamento",
+    "titulo": "Coisas que dão orgulho",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 900,
+    "categoria": "Comportamento",
+    "titulo": "Coisas que dão medo",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 901,
+    "categoria": "Comportamento",
+    "titulo": "Coisas que aumentam a autoestima",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 902,
+    "categoria": "Comportamento",
+    "titulo": "Coisas que diminuem a autoestima",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 903,
+    "categoria": "Comportamento",
+    "titulo": "Boas maneiras",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 904,
+    "categoria": "Comportamento",
+    "titulo": "Maus hábitos à mesa",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 905,
+    "categoria": "Comportamento",
+    "titulo": "Coisas que demonstram educação",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 906,
+    "categoria": "Comportamento",
+    "titulo": "Coisas que demonstram falta de respeito",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 907,
+    "categoria": "Comportamento",
+    "titulo": "Situações que exigem paciência",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 908,
+    "categoria": "Comportamento",
+    "titulo": "Situações que exigem coragem",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 909,
+    "categoria": "Comportamento",
+    "titulo": "Coisas que fazem alguém amadurecer",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 910,
+    "categoria": "Comportamento",
+    "titulo": "Conselhos que os pais dão",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 911,
+    "categoria": "Viagem",
+    "titulo": "Documentos para viajar",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 912,
+    "categoria": "Viagem",
+    "titulo": "Itens que não podem faltar na mala",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 913,
+    "categoria": "Viagem",
+    "titulo": "Meios de transporte",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 914,
+    "categoria": "Viagem",
+    "titulo": "Pontos turísticos brasileiros",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 915,
+    "categoria": "Viagem",
+    "titulo": "Pontos turísticos internacionais",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 916,
+    "categoria": "Viagem",
+    "titulo": "Companhias aéreas",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 917,
+    "categoria": "Viagem",
+    "titulo": "Motivos para viajar",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 918,
+    "categoria": "Viagem",
+    "titulo": "Problemas durante uma viagem",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 919,
+    "categoria": "Viagem",
+    "titulo": "Coisas que você compra em uma viagem",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 920,
+    "categoria": "Viagem",
+    "titulo": "Souvenirs famosos",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 921,
+    "categoria": "Viagem",
+    "titulo": "Tipos de hospedagem",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 922,
+    "categoria": "Viagem",
+    "titulo": "Tipos de bagagem",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 923,
+    "categoria": "Viagem",
+    "titulo": "Objetos proibidos no avião",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 924,
+    "categoria": "Viagem",
+    "titulo": "Coisas para fazer na praia",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 925,
+    "categoria": "Viagem",
+    "titulo": "Coisas para fazer na neve",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 926,
+    "categoria": "Viagem",
+    "titulo": "Destinos românticos",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 927,
+    "categoria": "Viagem",
+    "titulo": "Destinos para aventura",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 928,
+    "categoria": "Viagem",
+    "titulo": "Destinos históricos",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 929,
+    "categoria": "Viagem",
+    "titulo": "Destinos gastronômicos",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 930,
+    "categoria": "Viagem",
+    "titulo": "Destinos famosos no Brasil",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 931,
+    "categoria": "Música",
+    "titulo": "Bandas brasileiras",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 932,
+    "categoria": "Música",
+    "titulo": "Bandas de rock",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 933,
+    "categoria": "Música",
+    "titulo": "Duplas sertanejas",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 934,
+    "categoria": "Música",
+    "titulo": "Cantores internacionais",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 935,
+    "categoria": "Música",
+    "titulo": "Rappers famosos",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 936,
+    "categoria": "Música",
+    "titulo": "DJs famosos",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 937,
+    "categoria": "Música",
+    "titulo": "Músicas dos anos 80",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 938,
+    "categoria": "Música",
+    "titulo": "Músicas dos anos 90",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 939,
+    "categoria": "Música",
+    "titulo": "Músicas dos anos 2000",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 940,
+    "categoria": "Música",
+    "titulo": "Músicas internacionais famosas",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 941,
+    "categoria": "Música",
+    "titulo": "Festivais de música",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 942,
+    "categoria": "Música",
+    "titulo": "Instrumentos de sopro",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 943,
+    "categoria": "Música",
+    "titulo": "Instrumentos de corda",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 944,
+    "categoria": "Música",
+    "titulo": "Instrumentos de percussão",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 945,
+    "categoria": "Música",
+    "titulo": "Compositores famosos",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 946,
+    "categoria": "Música",
+    "titulo": "Cantoras pop",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 947,
+    "categoria": "Música",
+    "titulo": "Bandas de metal",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 948,
+    "categoria": "Música",
+    "titulo": "Músicas que ganharam Grammy",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 949,
+    "categoria": "Música",
+    "titulo": "Álbuns famosos",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 950,
+    "categoria": "Música",
+    "titulo": "Shows históricos",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 951,
+    "categoria": "Esportes",
+    "titulo": "Esportes radicais",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 952,
+    "categoria": "Esportes",
+    "titulo": "Esportes aquáticos",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 953,
+    "categoria": "Esportes",
+    "titulo": "Esportes de inverno",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 954,
+    "categoria": "Esportes",
+    "titulo": "Lutadores famosos",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 955,
+    "categoria": "Esportes",
+    "titulo": "Tenistas famosos",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 956,
+    "categoria": "Esportes",
+    "titulo": "Pilotos de MotoGP",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 957,
+    "categoria": "Esportes",
+    "titulo": "Equipes da NBA",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 958,
+    "categoria": "Esportes",
+    "titulo": "Jogadores da NBA",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 959,
+    "categoria": "Esportes",
+    "titulo": "Seleções olímpicas",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 960,
+    "categoria": "Esportes",
+    "titulo": "Artes marciais",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 961,
+    "categoria": "Esportes",
+    "titulo": "Grandes Prêmios da Fórmula 1",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 962,
+    "categoria": "Esportes",
+    "titulo": "Esportes praticados com raquete",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 963,
+    "categoria": "Esportes",
+    "titulo": "Esportes praticados com bola",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 964,
+    "categoria": "Esportes",
+    "titulo": "Esportes praticados na areia",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 965,
+    "categoria": "Esportes",
+    "titulo": "Esportes coletivos",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 966,
+    "categoria": "Esportes",
+    "titulo": "Esportes individuais",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 967,
+    "categoria": "Esportes",
+    "titulo": "Atletas brasileiros famosos",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 968,
+    "categoria": "Esportes",
+    "titulo": "Atletas olímpicos brasileiros",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 969,
+    "categoria": "Esportes",
+    "titulo": "Esportes paralímpicos",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 970,
+    "categoria": "Esportes",
+    "titulo": "Recordes olímpicos",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 971,
+    "categoria": "Marcas",
+    "titulo": "Marcas de celular",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 972,
+    "categoria": "Marcas",
+    "titulo": "Marcas de computador",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 973,
+    "categoria": "Marcas",
+    "titulo": "Marcas de TV",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 974,
+    "categoria": "Marcas",
+    "titulo": "Marcas de eletrodomésticos",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 975,
+    "categoria": "Marcas",
+    "titulo": "Marcas de chocolate",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 976,
+    "categoria": "Marcas",
+    "titulo": "Marcas de biscoito",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 977,
+    "categoria": "Marcas",
+    "titulo": "Marcas de sorvete",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 978,
+    "categoria": "Marcas",
+    "titulo": "Marcas de café",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 979,
+    "categoria": "Marcas",
+    "titulo": "Marcas de perfume",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 980,
+    "categoria": "Marcas",
+    "titulo": "Marcas de cosméticos",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 981,
+    "categoria": "Marcas",
+    "titulo": "Marcas de shampoo",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 982,
+    "categoria": "Marcas",
+    "titulo": "Marcas de pasta de dente",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 983,
+    "categoria": "Marcas",
+    "titulo": "Marcas de supermercado",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 984,
+    "categoria": "Marcas",
+    "titulo": "Marcas de água mineral",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 985,
+    "categoria": "Marcas",
+    "titulo": "Marcas de cerveja",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 986,
+    "categoria": "Marcas",
+    "titulo": "Marcas de refrigerante",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 987,
+    "categoria": "Marcas",
+    "titulo": "Marcas de energético",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 988,
+    "categoria": "Marcas",
+    "titulo": "Marcas de ferramentas",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 989,
+    "categoria": "Marcas",
+    "titulo": "Marcas de tinta",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 990,
+    "categoria": "Marcas",
+    "titulo": "Marcas de cimento",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 991,
+    "categoria": "Aleatório",
+    "titulo": "Coisas que começam com a letra A",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 992,
+    "categoria": "Aleatório",
+    "titulo": "Coisas que começam com a letra B",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 993,
+    "categoria": "Aleatório",
+    "titulo": "Coisas que começam com a letra C",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 994,
+    "categoria": "Aleatório",
+    "titulo": "Coisas que começam com a letra D",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 995,
+    "categoria": "Aleatório",
+    "titulo": "Coisas que começam com a letra E",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 996,
+    "categoria": "Aleatório",
+    "titulo": "Coisas que começam com a letra F",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 997,
+    "categoria": "Aleatório",
+    "titulo": "Coisas que começam com a letra G",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 998,
+    "categoria": "Aleatório",
+    "titulo": "Coisas que começam com a letra M",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 999,
+    "categoria": "Aleatório",
+    "titulo": "Coisas que começam com a letra P",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 1000,
+    "categoria": "Aleatório",
+    "titulo": "Coisas que começam com a letra S",
+    "dificuldade": "Médio"
+  },
+  {
+    "id": 1001,
+    "categoria": "Desafio",
+    "titulo": "Coisas que você faria se ganhasse na loteria",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 1002,
+    "categoria": "Desafio",
+    "titulo": "Coisas que você levaria para uma ilha deserta",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 1003,
+    "categoria": "Desafio",
+    "titulo": "Coisas que existem apenas em filmes",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 1004,
+    "categoria": "Desafio",
+    "titulo": "Coisas que ninguém gostaria de ganhar",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 1005,
+    "categoria": "Desafio",
+    "titulo": "Coisas que todo mundo já perdeu",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 1006,
+    "categoria": "Desafio",
+    "titulo": "Coisas que todo mundo já esqueceu",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 1007,
+    "categoria": "Desafio",
+    "titulo": "Coisas que você faria com superpoderes",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 1008,
+    "categoria": "Desafio",
+    "titulo": "Coisas que você faria com um milhão de reais",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 1009,
+    "categoria": "Desafio",
+    "titulo": "Coisas que você faria no espaço",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 1010,
+    "categoria": "Desafio",
+    "titulo": "Coisas que você faria se pudesse voltar no tempo",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 1011,
+    "categoria": "Desafio",
+    "titulo": "Coisas que fazem alguém desistir",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 1012,
+    "categoria": "Desafio",
+    "titulo": "Coisas que valem a pena esperar",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 1013,
+    "categoria": "Desafio",
+    "titulo": "Coisas que todo mundo deveria experimentar",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 1014,
+    "categoria": "Desafio",
+    "titulo": "Coisas que podem mudar sua vida",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 1015,
+    "categoria": "Desafio",
+    "titulo": "Coisas que deixam qualquer um feliz",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 1016,
+    "categoria": "Desafio",
+    "titulo": "Coisas que deixam qualquer um bravo",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 1017,
+    "categoria": "Desafio",
+    "titulo": "Coisas que deixam qualquer um curioso",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 1018,
+    "categoria": "Desafio",
+    "titulo": "Coisas que parecem difíceis, mas são fáceis",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 1019,
+    "categoria": "Desafio",
+    "titulo": "Coisas que parecem fáceis, mas são difíceis",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 1020,
+    "categoria": "Desafio",
+    "titulo": "Coisas que surpreendem as pessoas",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 1021,
+    "categoria": "Desafio",
+    "titulo": "Coisas que você faria se fosse presidente",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 1022,
+    "categoria": "Desafio",
+    "titulo": "Coisas que você faria se fosse famoso",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 1023,
+    "categoria": "Desafio",
+    "titulo": "Coisas que você faria se fosse bilionário",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 1024,
+    "categoria": "Desafio",
+    "titulo": "Coisas que você faria em um apocalipse",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 1025,
+    "categoria": "Desafio",
+    "titulo": "Coisas que existem só no Brasil",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 1026,
+    "categoria": "Desafio",
+    "titulo": "Coisas que existem em todo país",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 1027,
+    "categoria": "Desafio",
+    "titulo": "Coisas que as pessoas colecionam",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 1028,
+    "categoria": "Desafio",
+    "titulo": "Coisas que você não emprestaria",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 1029,
+    "categoria": "Desafio",
+    "titulo": "Coisas que você compraria novamente",
+    "dificuldade": "Fácil"
+  },
+  {
+    "id": 1030,
+    "categoria": "Desafio",
+    "titulo": "Coisas que você nunca compraria",
+    "dificuldade": "Fácil"
   }
 ]

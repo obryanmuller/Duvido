@@ -10,6 +10,7 @@ function Game({
   setTeams,
   challenges,
   selectedCategories,
+  selectedDifficulties,
   targetScore,
   roundDuration,
   usedChallengeIds,
@@ -24,7 +25,8 @@ function Game({
   const [champion, setChampion] = useState(null);
 
   const allowedChallenges = challenges.filter((item) =>
-    selectedCategories.includes(item.categoria),
+    selectedCategories.includes(item.categoria) &&
+    selectedDifficulties.includes(item.dificuldade),
   );
   const usedInSelection = usedChallengeIds.filter((id) =>
     allowedChallenges.some((item) => item.id === id),

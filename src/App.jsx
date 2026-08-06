@@ -3,10 +3,10 @@ import Header from "./components/Header";
 import Footer from "./components/Footer";
 import Home from "./pages/Home";
 import Game from "./pages/Game";
-import Admin from "./pages/Admin";
 import initialChallenges from "./data/challenges.json";
 
 const GAME_STORAGE_KEY = "duvido:active-game";
+const DIFFICULTIES = ["Fácil", "Médio", "Difícil"];
 
 const loadSavedGame = () => {
   try {
@@ -17,13 +17,23 @@ const loadSavedGame = () => {
     const validSelectedCategories = saved?.selectedCategories?.filter((category) =>
       availableCategories.has(category),
     );
+    const validSelectedDifficulties = saved?.selectedDifficulties?.filter(
+      (difficulty) => DIFFICULTIES.includes(difficulty),
+    );
     if (
       Array.isArray(saved?.teams) &&
       saved.teams.length >= 2 &&
       Array.isArray(validSelectedCategories) &&
       validSelectedCategories.length > 0
     ) {
-      return { ...saved, selectedCategories: validSelectedCategories };
+      return {
+        ...saved,
+        selectedCategories: validSelectedCategories,
+        selectedDifficulties:
+          validSelectedDifficulties?.length > 0
+            ? validSelectedDifficulties
+            : DIFFICULTIES,
+      };
     }
   } catch {
     localStorage.removeItem(GAME_STORAGE_KEY);
@@ -34,10 +44,12 @@ const loadSavedGame = () => {
 function App() {
   const [savedGame] = useState(loadSavedGame);
   const [page, setPage] = useState(savedGame ? "game" : "home");
-  const [challenges, setChallenges] = useState(initialChallenges);
   const [teams, setTeams] = useState(savedGame?.teams ?? []);
   const [selectedCategories, setSelectedCategories] = useState(
     savedGame?.selectedCategories ?? [],
+  );
+  const [selectedDifficulties, setSelectedDifficulties] = useState(
+    savedGame?.selectedDifficulties ?? DIFFICULTIES,
   );
   const [targetScore, setTargetScore] = useState(savedGame?.targetScore ?? 5);
   const [roundDuration, setRoundDuration] = useState(savedGame?.roundDuration ?? 60);
@@ -53,37 +65,43 @@ function App() {
       JSON.stringify({
         teams,
         selectedCategories,
+        selectedDifficulties,
         targetScore,
         roundDuration,
         usedChallengeIds,
         updatedAt: new Date().toISOString(),
       }),
     );
-  }, [teams, selectedCategories, targetScore, roundDuration, usedChallengeIds]);
+  }, [
+    teams,
+    selectedCategories,
+    selectedDifficulties,
+    targetScore,
+    roundDuration,
+    usedChallengeIds,
+  ]);
 
-  const startGame = (teamNames, categories, scoreTarget, timerDuration) => {
+  const startGame = (
+    teamNames,
+    categories,
+    difficulties,
+    scoreTarget,
+    timerDuration,
+  ) => {
     setTeams(teamNames.map((name, index) => ({ id: index + 1, name, score: 0 })));
     setSelectedCategories(categories);
+    setSelectedDifficulties(difficulties);
     setTargetScore(scoreTarget);
     setRoundDuration(timerDuration);
     setUsedChallengeIds([]);
     setPage("game");
   };
 
-  const addChallenge = (challenge) => {
-    setChallenges((current) => [
-      ...current,
-      {
-        ...challenge,
-        id: current.reduce((highest, item) => Math.max(highest, item.id), 0) + 1,
-      },
-    ]);
-  };
-
   const exitGame = () => {
     localStorage.removeItem(GAME_STORAGE_KEY);
     setTeams([]);
     setSelectedCategories([]);
+    setSelectedDifficulties(DIFFICULTIES);
     setUsedChallengeIds([]);
     setPage("home");
   };
@@ -101,34 +119,26 @@ function App() {
       <Header
         compact={page !== "home"}
         onHome={goHome}
-        onAdmin={() => setPage("admin")}
       />
       <main>
         {page === "home" && (
           <Home
-            challenges={challenges}
+            challenges={initialChallenges}
             onStart={startGame}
-            onAdmin={() => setPage("admin")}
           />
         )}
         {page === "game" && (
           <Game
             teams={teams}
             setTeams={setTeams}
-            challenges={challenges}
+            challenges={initialChallenges}
             selectedCategories={selectedCategories}
+            selectedDifficulties={selectedDifficulties}
             targetScore={targetScore}
             roundDuration={roundDuration}
             usedChallengeIds={usedChallengeIds}
             setUsedChallengeIds={setUsedChallengeIds}
             onExit={exitGame}
-          />
-        )}
-        {page === "admin" && (
-          <Admin
-            challenges={challenges}
-            onAddChallenge={addChallenge}
-            onBack={() => setPage("home")}
           />
         )}
       </main>

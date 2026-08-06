@@ -9,9 +9,19 @@ function ChallengeCard({ challenge }) {
     );
   }
 
+  const difficultyClass = challenge.dificuldade
+    .toLowerCase()
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "");
+
   return (
     <article className="challenge-card">
-      <span className="challenge-card__category">{challenge.categoria}</span>
+      <div className="challenge-card__tags">
+        <span className="challenge-card__category">{challenge.categoria}</span>
+        <span className={`difficulty-badge difficulty-badge--${difficultyClass}`}>
+          {challenge.dificuldade}
+        </span>
+      </div>
       <p className="challenge-card__label">O desafio é...</p>
       <h2>{challenge.titulo}</h2>
       <p className="challenge-card__hint">
